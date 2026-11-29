@@ -1,127 +1,83 @@
 {
-  "updated_at": "2026-11-29T08:30:16+09:00",
+  "updated_at": "2026-11-30T08:34:39+09:00",
   "categories": {
     "반도체": [
       {
-        "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나 - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TS0NPWHRWR1JMd3BNeDNybE1yeGE3eWZqM2pyOXE4eGZlRERFbzZtTHBTbUo4M1NLUmpLMEQxS1ZJTDBjUmJVWFFWS2x6d1F6MlVJd1NHTC1nblXSAWBBVV95cUxNeXozd1FENjZZQUVkd3NDOVJLTHhtcXEwYjZnTEFQeVZYTGh2MXNVS0tLejNON09Gd2lhUGk0TDlKYlVGdmt4RWNtV0NmU0NiTFZ6NWpWbWF5WmdycEVmZmw?oc=5",
-        "source": "연합뉴스",
-        "published": "Sat, 28 Nov 2026 21:37:00 GMT"
+        "title": "메모리 부족은 그대로인데, SK하이닉스는 왜 고점에서 62% 내렸을까 - 네이버 프리미엄콘텐츠",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlcwbVFjaUlGd2dPZHJ0SG9iQkRtTGFOQ2lsY2ROd2FXTXpGcERpMUdkNmNOc2ozcGVMN0VoU3d2NnJ3WXVpYlZ2bGUzdjMyZzF2OThocm11SUdxTWhjN3N4TUVFZzd1WFBQODB4dTFBdUotOWY1d1ZYcERUcmRBamlXOE5XYVpKUjY0dnl5UUdaUQ?oc=5",
+        "source": "네이버 프리미엄콘텐츠",
+        "published": "Sun, 29 Nov 2026 18:40:00 GMT"
       },
       {
-        "title": "삼성전자 출신 임원도 경고…韓 반도체 웃고 있을 때 아니다 [강경주의 테크X] - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsMk83VnZkU0FTUW93T2kwWU93WlFlTzc3NUJrcW5STU1GOEY0WWw1R1k0V1c0TXR4TWpSaFRULUpqd2tBR2ttRWtTMklRR2YtQTdTRG5TSFN5dw?oc=5",
-        "source": "한국경제",
-        "published": "Sat, 28 Nov 2026 00:30:06 GMT"
+        "title": "삼성은 개발 지휘체계 단순화…SK하이닉스 조직개편에 쏠리는 눈 - https://www.sisaworld.kr/",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92T211WlBKRFl4T2RCd0RXMy1HcV9aYkNVcG5kcGtiSGV3V0lnMGNZcDlsVlFNdXVJUDV3Z1V3WWg5TzdDTGxkSlFxTGdfbjFuMUdrOVhPNVVTSGtST2lnT0RXRWRwczIxbEE?oc=5",
+        "source": "https://www.sisaworld.kr/",
+        "published": "Sun, 29 Nov 2026 15:26:19 GMT"
       },
       {
-        "title": "삼성·SK 반도체 조직 전면 정비… HBM 장비·소재주에 기회 오나 - 핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nanNuTmhnTjljVjk5Q2FmRFFTS1d5YmF1dVByTFFxUFFPc1Q2RklIc1ozZlY2dGdLLWtnTkhPT2RFRVpxU1l1d1JVZzFvWmhqS3RkSnZORlk4VzBrOUZDa3ZvSW5qek9XVjc0WU01S1prRknSAXdBVV95cUxQRkVreXdPYUtMZkRaNWNCRlVUcDRubmRWenpSMEU0cGVkemgzeFlXaVpsNlZTbmxTanJqUnNXVngwbEtKMERCTGxOV0FWMUlqbGFNZkY1c3Fob3Y0M2x1UzRtdjBxZGxBSFZmcjRMRmFnNWFfTXBQZw?oc=5",
-        "source": "핀포인트뉴스",
-        "published": "Sat, 28 Nov 2026 22:23:00 GMT"
+        "title": "[THE COMPASS] ‘HBM 대박ʼ 난 SK하이닉스, 다음 승부수가 낸드인 결정적 이유 - 한국금융신문",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnOUNaX0tySEtSaDIwaGJHZWxwVnc0T05YczJsRTdKOWdmYmEwS2dSc3N3NHduSlFTV0lvY1ZTZmxJZXc5Xy1lMmxHVnc3T0h5N0lUXzl1MjZncXdicy03VzBmejhna1htcUFTZjRhT3dlRmRXcFhHNXRXXzg?oc=5",
+        "source": "한국금융신문",
+        "published": "Sun, 29 Nov 2026 15:00:00 GMT"
       },
       {
-        "title": "'메모리 장인' 삼성전자 황상준 'HBM 역전' 겨냥, 차기 HBM·D램 선제 개발로 판도 바꾸나 - 비즈니스포스트",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4WkZyZkJxRlZJN3I0ZmVaMDQ1WWk2S0pYenozSFlKOHB1V1YxSGxibWt2Rl9YV29UN3ZrOEJRajE1dHNHajJnUUpTTjREZlloWE5NcEV5RE8zcVdOWS1lVERyLXhGLU16RVNiQ0l6NloyLUk?oc=5",
-        "source": "비즈니스포스트",
-        "published": "Sat, 28 Nov 2026 21:00:00 GMT"
-      },
-      {
-        "title": "SK하이닉스 ADR·마이크론 7% 급등…한미반도체부터 HPSP까지 K반도체 '잭팟' 터지나 - 핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vZ3RGUDBKU2Vmb0JOMGNaSVkzdkNYNkZzNU5BMExpTnZSQ1psSmV1WlU0Q0pFQkR1Y0I3VVhyRjlMWlQ2RWhLeFFPVnhXYUVmajBEdkliOGxxXzVDaWhVaXhqelVJbThta2h2U3A0Q0toTTDSAXdBVV95cUxObUsxWk1DMFo4bVp2OVl2cXlaZHAxVEliRmNzcEJjcjZRamFOTzRVRVVEX3BETmVyNkRIbVJtVzJPV0h4T1NleWJLTEpLTmVwVmY0cTc5NlpGQXBXN0pJS1VqekliYmVvZXgxY2NxNi1QalhOWTMxaw?oc=5",
-        "source": "핀포인트뉴스",
-        "published": "Sat, 28 Nov 2026 08:00:13 GMT"
-      },
-      {
-        "title": "엔비디아 신용등급 흔들리고 화웨이 HBM 추격…삼성전자·SK하이닉스 위기일까 기회일까 - 핀포인트뉴스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAybTNKZFVuQzJDRjBHVlpGZjY5a0U2ZUF1OXFnXzhZSlU0QmlLSWZ4c0pZUVlNaEhMRjFYa2RMTDdFVTg0M0hSMkJJc0hiLUdBcWNUNTlFeUphVkVRWExwRzlHRmY0bTl2bUZ3dnl2OGI3NEHSAXdBVV95cUxQWC03YVpURG81eEl0SWN3YnJuVkNUb2owVWtNZW5hb0doeHotQXZnQ0xZQ3VZSzZIcW1aSHZCRHlHdjZDNjNyVkhiY2tHMmVvZUNHdHRTNy0zZk9QeFlGaDBWZDhQXzk1TG05OTZrOFpTZ2t4UzJCVQ?oc=5",
-        "source": "핀포인트뉴스",
-        "published": "Fri, 27 Nov 2026 23:42:17 GMT"
+        "title": "삼성전자 반도체 조직 재편…SK하이닉스 AI 경쟁력 강화 주목 - 서울경제TV",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LWG1ocElkaHEybHY1aXhDcE9sMHExM01YWVQxQlVxMG5sTUo2bWVFRXFoMW5xdXdnVGo1aUxLcXJhY0ZneUY3R1E1dHNmcmIzdUFrdlRLODA1amstdHIwdmRJZ00?oc=5",
+        "source": "서울경제TV",
+        "published": "Sat, 28 Nov 2026 23:41:28 GMT"
       }
     ],
-    "국내 주식": [
-      {
-        "title": "\"증안펀드 증액 하려나\"…코스피 3%대·코스닥 6%대 상승 - 머니투데이 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZX2xzeGFFTkJOSmlUaGEtYVJNcHplVlVGNm5ybERBUy1QZVdsV1ZKemtpeF9QcjQxTGRVeXExZW54bVdFWk1hVzQ4b2xFblRZSHVBUU1aSzR4M21hTFMyUVBfVGQ2RmVN0gFuQVVfeXFMT1o5dzVDYThfZXpHWmcwclNjUjJZSndJUTVRbFRydXUxYmo3T0x6TFY0ckdGWHRLMmJXS3c0S0dMazhmbW9oOUpDSjdBdE01d2RHQk5pNmR2cjMzUG4zY0VCNndEaUF4d2ZReXBqUmc?oc=5",
-        "source": "머니투데이",
-        "published": "Sat, 28 Nov 2026 08:24:10 GMT"
-      },
-      {
-        "title": "\"코스닥 8%, 코스피 4% 쭉쭉\" 증안펀드 기대, 외인도 올라탔다 - 머니투데이 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KYTEtcXBBUGpXdWVvVllISHQ3cmsxN3drdVZGbVNYNEpWVWdIckF5ZURCMUNFcEwwVGRLMjlQUHYtQkFiMDJUTFlxZE04ODF4S0NxSlFHU1h0c1VhN25mdHlfbUtTZmJJ0gFuQVVfeXFMT3pqTVZvX2FCMFIyUUpzbDBZdzJydGJaTDZ6QWg1RmhKcTNZbU12bV9VVHB0bWNkc1IxVDdMekRYaDYxck5Ua29GUThoR2MwY1ZNb3NoTXdJMzI3NXhleHVyZXVONnIyZW9idFZOWUE?oc=5",
-        "source": "머니투데이",
-        "published": "Sat, 28 Nov 2026 08:09:05 GMT"
-      },
-      {
-        "title": "[주간 증시 전망] 코스피 4,900선 회복·코스닥 9.81% 상승…극심한 변동성 속 반등으로 마감 - 업코리아",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heXJvbklUelFvQlZfbHFpSW90alI3Y3RBZS0zdW1SVEl1a0NOWTNGaV91dWZ0N000LUJMcTV4b2pmUm5uSXBjSmZ4ZEVmelAwVHNmbnNRc2Q5T1pwOGJCN0M1V2oyOUNXdUc5Ynhn?oc=5",
-        "source": "업코리아",
-        "published": "Sat, 28 Nov 2026 06:42:21 GMT"
-      }
-    ],
-    "미국 주식": [
-      {
-        "title": "美 증시 기술주 반등에 랠리…나스닥 주간 6% 급등 - 스페셜경제",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1wUWJZd0FabjRhUVRweUYxSHJvSjVuTUdxVTY3bUJLdTlkaWFubHAtTkItU1R2SzJYMVlZazZBU1FTamFTSmkyQ2duU0NlUDhXVlMtQkg4ZnF3eUFYcjl3TnVWQ2Q2TEwwVFZhdA?oc=5",
-        "source": "스페셜경제",
-        "published": "Fri, 27 Nov 2026 23:55:10 GMT"
-      },
-      {
-        "title": "뉴욕증시, AI 투자 불안 완화에 일제히 상승…나스닥 2.31%↑ - 산경투데이",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZandTX191RUx6NGl6SnFHeGxmSEF2NXNuY25tRGV1bXdSMVJDdC1UOFQ3M09rNFJVelV1ejB6TXRoeVJEam13MXRtVlExRWNtZzQxc21lc3NVbUtvWEZUMEpXV1VfcTg3YzB4VGtsdFjSAXRBVV95cUxQYjZZU0pObllrNVRhMDdZaEFhS21LZ09jQ3h1dTlHb1R5eWRReXJYRFN0eEl6cmJGWWVYR3ZTcHM3U0stWTRfTlJhSl9reElCbFZ0QkNFTm1odDFmRllfS1JBR2t5Z1pPVlNxNm9HVTQxTVJwSg?oc=5",
-        "source": "산경투데이",
-        "published": "Fri, 27 Nov 2026 23:30:28 GMT"
-      }
-    ],
+    "국내 주식": [],
+    "미국 주식": [],
     "경제": [],
     "AI 기술": [
       {
-        "title": "李대통령 \"전세계 AI 경쟁서 선도국가 되도록 모든 역량 동원\" - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OUVhVOUthbk4xU3d6aUwwSzBjUFlVcmFVNE1tQ2lYVGNwWmxpNlFvT2ZDbXg1TmlpeGFPZUpjNVJvNW9SOHhVbnFtb2xacThGZThGb09Bb2g1elXSAWBBVV95cUxPcmFRRDRUY3hTV1FqeGQ2MUZ4M0xrWTRGMl90RWFfRU0zckRDV1EwZERUUkRtLXF1Q3BqTjk5T0RRMnRBT0p5Q0hxNEhNZm51TzA4OFdtLUFrNFVaOTR0TGU?oc=5",
-        "source": "연합뉴스",
-        "published": "Sat, 28 Nov 2026 03:02:01 GMT"
-      },
-      {
-        "title": "AI 데이터센터 냉각에서 새 먹거리 찾는 중국 가전 3사 - 머니투데이 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Y1RVVGJoZWI0b2dJN3FkTU5UWnFsZ0pKN29pcWFORkpoWjVmaUY2bjZjV3VDNmdKQjZrOGF6bmpaR3VUNTJzRWN6S2xIVnQ1bl9iLW9OOEhNTXVkY1pGNkY4bzdhSXl00gFuQVVfeXFMTWxzVFdlNXdwOUhUeXg4aUgxV3ZPOXhfX2lNdXdOYi1TMy1jM0ZWWVQ3a2xfVXdZUFdYQXVlUkxNb3dyZm55Zl9sR0xuY1pQdUhHSVBKanZvanBaRHdHQnVMSThkeF9DY1N5TExlc2c?oc=5",
-        "source": "머니투데이",
-        "published": "Sat, 28 Nov 2026 21:00:00 GMT"
-      },
-      {
-        "title": "우크라 드론 공세에 러 정유시설·데이터센터 '몸살'…'AI 강국' 야심에도 전쟁 족쇄 - 파이낸셜뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WTXVzTy13X283ZFZuWWg3NE5SMmgtZmo3OTUzYzI5ZTdscHZhNUZYa01lSmlCZXhfUTdyR1NybG5vNWZSQlEtNXFNWFQxZGltdDdKQUZ5Y01FQQ?oc=5",
-        "source": "파이낸셜뉴스",
-        "published": "Sat, 28 Nov 2026 16:27:38 GMT"
-      },
-      {
-        "title": "李대통령 \"동해 AI 데이터센터, 글로벌 투자 마중물 될 것\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5veG5YeVVxekstLXhib29uSENROWxkaFZSZlhBY205LXNhUW9NMTQtRml0VTlYdzdhUVp1RURGNWlTS2c5ckFwczZ3c09kM2VRcjhCbGIxRGstUQ?oc=5",
-        "source": "한국경제",
-        "published": "Sat, 28 Nov 2026 06:26:02 GMT"
-      },
-      {
-        "title": "GS, '메가프로젝트' 동해 AI 데이터센터 착공…15조원 투자 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TMTRDZm1IYUdxWmowNzZpa1JKWmI0cmNnTElfTWVrVVlncU1JaTZHRk5KUXdrY3FWYVllMmFVRFNwTTJXUkM1bnJzVDNKUlRKMFdEQVQxblU2Zw?oc=5",
-        "source": "한국경제",
-        "published": "Sat, 28 Nov 2026 04:34:46 GMT"
-      },
-      {
-        "title": "李 “강원, AI 산업 핵심 거점으로 도약”…동해에 아시아 최대 데이터센터 첫 삽 - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYV9HNHoxMXFqZ1k0LUlCeV9wZGROM2V3ejJFcnVxdzlGVElseFk3aFNJYXJPdDVOdVE0UHJpS3JrcmQzLTBFSzZYam9JRVRCQ0I2SUJUdG1uTWl3TkdYVVRGNzdJNU9OdnpTUUd3ZjRhZG1zMGlMNmF5Nm5SUjhNYQ?oc=5",
-        "source": "이데일리",
-        "published": "Sat, 28 Nov 2026 03:11:02 GMT"
-      },
-      {
-        "title": "李대통령, ‘동해 GS AI 데이터센터’ 착공식 참석…“아시아 최대규모 인프라” - 서울경제",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HYlJBZ1VzZVlEVTdzZXBHUTB3OG5fclJZaTFrQ0hvVFZFa0o0c2F5SHlVUXRVcC1zbjRCSGM2Ry13Q2QyZ2JjUTktaE1QYmlrbWfSAVNBVV95cUxQRjd5cFlYcFRYU29yazFLMzMzVDBJSG5OMDZDSDMzeDUxYlZUVzM4aWZmWWhDeDAyVlZFUFpyRkg0OEVxMXBRTXdtYnFNTG9OU2FGOA?oc=5",
+        "title": "GS, 동해에 亞 최대 AIDC…허태수 회장 “지역 동반발전 모델로” - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VbmxjOGk3Q01yNXp4LXkwN00yQldPMVktUnJWZl8xMkgwbWpITTNzaGdvQzNKT25nWjVjUXQxSHVrczhqQmZqLUlVdkV5UWFBdnfSAVNBVV95cUxPWHhEX2h0Ul80Q2M2ZFVwLU9kM0xBanpBaC1xSkhxMXRaRl9CUW43RUxSajRmVzNnU0E1a3ZlVHRzTlFBczMtNUNBM3g5dHVpYmhpSQ?oc=5",
         "source": "서울경제",
-        "published": "Sat, 28 Nov 2026 02:49:03 GMT"
+        "published": "Sun, 29 Nov 2026 09:34:00 GMT"
       },
       {
-        "title": "메가프로젝트 '동해 AI 데이터센터' 착공 - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamlpeTMyOTItVEFSOUhOdFkxVEZ1bnd4WHZuUUpOblQ4MmFJeF9jQmZMNlQxY2p1aVNYc1FSZXo1YXBHeDl1N3FNSXUxdHFHWk1DZ1RZVDJaekZXOHQ1SlhiRm5GMk9JdG10NXhiMkU5Wk1LRE9CWGhsX2prZURmNQ?oc=5",
+        "title": "국민성장펀드, 현대차그룹 새만금 사업에 2.2조…대한항공·두산에도 자금 공급 - 이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMU1xQXBJQkQ0OEpUTnRQNWFrei1Od2NvWjYtWWlhYkFraEx0LU5kMW84UE1KVHVEMVM2UjNhQTBJaTZ0R2RRdk9jdTh6YjBXQkVPVEdwaklkM3Ffd19yQjRDQ09pWnVTUFpBd05sNlQyUmF6S3E3QWJVN05YUDVYVg?oc=5",
         "source": "이데일리",
-        "published": "Sat, 28 Nov 2026 02:38:51 GMT"
+        "published": "Sun, 29 Nov 2026 03:00:09 GMT"
+      },
+      {
+        "title": "GS, 동해에 1.2GW급 AI 데이터센터 착공…2029년 가동 목표 - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mdGNYTGJ2NmREYnNHS2VWSHJ0ZWwwUHFoWFItN2VDbXplRHFMT1FPZDV3WTBWcUdVMmUxU1Q1S2x5Qm8tblFuazNpeFY2NXhlcnfSAVNBVV95cUxOOXpadElNQTZXbms5bTV4ZEQzbEwzTHpmaEpMUnh2eVlKSDJCY0cxTjMyelVMVllNdVQ3c2tpNlQwRzVDcElyN3ZBYk5WdlFhb2pKbw?oc=5",
+        "source": "서울경제",
+        "published": "Sun, 29 Nov 2026 00:36:54 GMT"
+      },
+      {
+        "title": "네이버 AI팩토리, ‘베라 루빈’ 맞이 준비 한창…냉각·전원 다 바꾼다 - 디지털데일리",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hN1MxYm1vY1hHeEl0MlhUWDQ5bGk3Y1U5VzhzcGFRLUU2REhySjlaNi1BcU5JOHM2b0dEdGV0cTI1MldEQkZ1SWZGekhYWnEyYi10LXVqOGFTejZSUExDRXpUbmc?oc=5",
+        "source": "디지털데일리",
+        "published": "Sun, 29 Nov 2026 23:00:00 GMT"
+      },
+      {
+        "title": "한국 원자력의 대가가 만든 초소형 원자로, AI 시대 판 바꾼다 - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLWQ2VWtxMHlhaVh5OTVFQVlhRDRVeHVkdEMxYVhKTVVXVXlsZ3d3MXVzdGdoSXdLcnB2MEVhV25ZVkw3eTNwUThaZE5QOEdYaWRfb2VQQjU2S2JGVm1xNnNmMDFSUGNHaXc3RXE2Xzd5Z0lnUWQzLXZsNUFjMW1UQ2JOVDZTNGpiSnFJ?oc=5",
+        "source": "조선일보",
+        "published": "Sun, 29 Nov 2026 21:00:00 GMT"
+      },
+      {
+        "title": "AI 부정적 이미지 지우려는 트럼프…반도체·데이터센터 투자 불씨 - 핀포인트뉴스",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1RWUlIVEhTdmc2ZUw3eGt3cHFoSGgteTFQQU14TzBzSmVSMTNCcDRucDZKQnRUeVZnVURaNGFBZ0hxVU5sUW5WQm9mUi1vVUFReUdwekl0ZXJlMHc3T1dINlR0NXhYWGthMzhsQzFXXzV0b2fSAXdBVV95cUxPM2xuckYxcHhHaHB5NC1vaDEyaFU3ZmFRaGlEQVNuamN2VW5wenE1aFBiejdFWnhRRmR3ZGFNZU5vNHFJb3FWdV9TSjNGTVFQZjVoVXBqYXBBV1dlSzNQWGZraVBDZFFfM2hYVTRjMG1nMkt4MHJiaw?oc=5",
+        "source": "핀포인트뉴스",
+        "published": "Sun, 29 Nov 2026 20:06:35 GMT"
+      },
+      {
+        "title": "강원 AI데이터센터 찾은 李 “모든 역량 동원해 세계 선도” - 동아일보",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DWjh1ZUUxSzd3V213aHd6ZW1jemlmaG12dy0zNl9ZSVVCZkQ4YjJQclhmNXQzMnR6MEZDd0lYZER2bUVRb0JIOUtUQnZkcWJQUU90NDloNFNKRVpqckpKUU5Ddkt3U01iMl95R09EN0FPNmdOcmZj0gFmQVVfeXFMTmVJUjhwcVNwbmxGd2hibGw1RXV4MWwyUWhYRFlVRFNHZjBkTFR2QzNXSi1CN2IyaHE2VlptT0s3YXI3eXlPMXNqN3pkbTdLRzdQbXdoZDJ6X3E2MmV5aUxVNXZfdmN3?oc=5",
+        "source": "동아일보",
+        "published": "Sun, 29 Nov 2026 19:30:00 GMT"
+      },
+      {
+        "title": "스타트업의 혁신 기술 연결… 국내 AI 생태계 함께 키운다 - 조선일보",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeU5DVjVJSnhOZ1VoMldoSUJJdDI5QldXREFuaklWU01ZYkNOcEFYbDFDandNd0dmcC1QRjA0LTkyYjFuUmhteHp0OTh1OGQyQ1U1bnVYeEg0MEp2RVVXVlZPbWVFdy1RR1RvU3I1YklXTDF0RkpTOHdYN3Jpb2lOemVYSEFFelJHZzVvalFsTQ?oc=5",
+        "source": "조선일보",
+        "published": "Sun, 29 Nov 2026 15:53:01 GMT"
       }
     ]
   },
