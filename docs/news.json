@@ -1,131 +1,80 @@
 {
-  "updated_at": "2026-12-11T20:53:09+09:00",
+  "updated_at": "2026-12-12T21:04:42+09:00",
   "categories": {
     "반도체": [
       {
-        "title": "[삼성 메모리 조직 해부] SK는 개발통, 삼성은 영업통…미주 수장 '엇갈린 선택' : 네이버 블로그 - Naver Blog",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVhJM0VXajBSMGZFY2hIRHZnci1Zc0dyM1pzOFBfRkFyTTVKX2w0U1BhSVNyS0Z6UjRpYVBGQmc0WUJYd2RYWUN3X2drR1NVbnZuTGxWXzRjcW1xbVc0dnEtOENaekswU2ZIU0xvaWRLN2o3RXUzT0JodFByeFdzVjNhR3hkYlowSkpoT09ZYw?oc=5",
-        "source": "Naver Blog",
-        "published": "Fri, 11 Dec 2026 06:50:39 GMT"
+        "title": "HBM만으론 부족하다…AI 시대 낸드의 재발견[이슈속으로] - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44M3pRSVBtYmlVbzJHaTR6X0Q1RVpucno5VFhnZG5JaHAwM25ueXJJUVVUUDV5MHQyaGRQNnBNN0x0MUhfX3dwVmllV09yN0RiTmVOWl9nSElxeUdTRlBJMC12MEVOeUIxZ3NsRNIBckFVX3lxTE5kOGRzS0ZUQ19SdGxMU0JQa0djWnFHdWZfODVRYXpEaVJIczBRNzktbGgwNlBPMGRiemZZNU9FbzU0YW1faWpJWDU2dkI5SG5NaGNZemtSUFV3VmZIWTN3Q2R0bVE1ZmpnWEgySFJXNjdPZw?oc=5",
+        "source": "머니투데이",
+        "published": "Fri, 11 Dec 2026 22:12:00 GMT"
       },
       {
-        "title": "AI 시대의 반도체 경쟁, 삼성전자와 SK하이닉스의 미래는? - 한국공공정책신문",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBPa0NKeWUtMHdNMFllbjJYaGRiYUlLZXpaZWVtUzIzZVZfc29DSkItcXRHUDVIU3lZTGhSbUtla0hUcWs?oc=5",
-        "source": "한국공공정책신문",
-        "published": "Fri, 11 Dec 2026 05:51:59 GMT"
+        "title": "삼성전자·SK하이닉스 또 다른 변수 생겼다…엔비디아, AI 반도체 공급 방식 전격 개편 - 데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LMVNJM25JeWNkS3ZVVndsb2tEWjZkc3RoWnNBZ3pfN1JNemRDNnNtYnNCdWUzNmt0R2FFYzc4ZGlpSklFanBWQ0lVNHhNbWN4RFpBT2JsZ25WYlNSVFBVb1JYWEF4Y01MQTQxNjRR?oc=5",
+        "source": "데일리25",
+        "published": "Sat, 12 Dec 2026 07:41:03 GMT"
       },
       {
-        "title": "中 반도체, 삼성 턱밑까지…HBM 수율 40%보다 무서운 물량 - 아주경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zRVhuaXk1ZkhCa2Q1QXZJWTlJVkNWVkZVZTYzM1J5bEtBUWJSRTBqN3F2T21tWHlDNXJwWDJLdkNPTy1jX01MYXR6cWlJeHJBYm5yMUFUZGFwZ9IBWEFVX3lxTE9nLU5Fdk5VSzktTDJzdUVqTUZ5VGhtWEVNWlQybjdybExUWC1XMHd1Uld5MFJmVnJzZ3RPM2hYTnQ5MlNLRWZodUM0bWtTUEZLNG1jQU8xdHE?oc=5",
-        "source": "아주경제",
-        "published": "Fri, 11 Dec 2026 02:39:27 GMT"
+        "title": "삼성전자·SK하이닉스만 볼 때 아니다…2027년 AI 시장, ‘돈 버는 기업’ 가려진다 - 데일리25",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YekJCUGdJUWhrVzEwRl9PeUZjMHcwSzEyU045R3FKOHo5SjFJZGd6RzAwR29NVGlkdUhyNDJUcVBkeDNwcFgyNDhadG9IY29OaGlkY1hSN2JnTWhqaENuWjJtb3BzOFdmN3JMbS1n?oc=5",
+        "source": "데일리25",
+        "published": "Sat, 12 Dec 2026 01:40:00 GMT"
       },
       {
-        "title": "中 굴기에도 HBM은 여전히 삼성·SK…'양산 격차' 뚜렷 - 블로터",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hSFVRYnhhT01kcEhEZ0QtdVBsUnhIQTJ2Y3pIYjM1ODd3blpWVTU5MDZ4SGFDVE45N0JrallYWjFWZjlTRDg0Q0hqZlB6M3ZIQkMtOXc0TjBRNE9id0oyZ19EM3paemc40gFsQVVfeXFMTnFjNjc4a1VnRklQNHBsNDVWaW9XcWpDMDVHalAwbmYzZmZkcm9MVnZXcEhWaWNHMDEzbUdaYUtObElSNncyNTU3V1N0bHRIbzkwNmI0U05xQmRhcFRrVEhudTFjVmpHVHdTTWdU?oc=5",
-        "source": "블로터",
-        "published": "Fri, 11 Dec 2026 02:32:28 GMT"
+        "title": "기술 추격 나서는 중국…삼성·SK, 차세대 낸드 확보 속도 - 뉴스톱",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oakJOX3F3RzFXNlQ2UkI0dm9tdjNnSVRscHlLR184LWJuMC04el9NT3F1MVFfaDk1OXNEdXRjdWVjMmRXZko3VERhOWptd2tDMkc5ZjBYdUlaLXktN1E?oc=5",
+        "source": "뉴스톱",
+        "published": "Sat, 12 Dec 2026 01:00:00 GMT"
       },
       {
-        "title": "HBM은 韓·美, 범용은 동남아…삼전닉스, 메모리 생산지도 다시 그린다 - 에너지경제신문",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PQzJJbW9RZS11WE1yUDRxb180a3ZyeWNucDRsYzZqRk1uZnhTQmJ0a3ZDU21iNHFsU1YzWXZ1b0hHOVduaXNJekpZNEhzTHZGSUh2ajdpbldXNVE?oc=5",
-        "source": "에너지경제신문",
-        "published": "Fri, 11 Dec 2026 01:49:43 GMT"
-      },
-      {
-        "title": "HBM 이어 낸드 기술 경쟁…삼성·SK하이닉스, 저전력 메모리 승부수 - KPI뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HcFlJd19LRGpSSVZXZU84LXJIVGVxc3p2WVAyUE1qYVFMa0IzSDZQWFN0VE5FbUlXUEo2RWV0X1dmU1ZCRVp1cy12amdqdDJUdFhEclJKQ3lVMk1K0gFTQVVfeXFMT3JWdTdnS19YejZGS2EzY0MzRVphdDItZWVIWjd1LVRjOWdWampGaVFTSzZ0TENDZ081dWdzYzNwaE9qWXUxaU1QWnVUV3lZUlFiWms?oc=5",
-        "source": "KPI뉴스",
-        "published": "Thu, 10 Dec 2026 20:38:50 GMT"
-      },
-      {
-        "title": "브로드컴, 4분기 AI 반도체 매출 245% 급증 - 조선일보",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcXVvTkVDa0M0M3lMN19KaUxJbURSWGxLOVl5UXFHd21yWkNHS1pkd3VuUlJhV1J2UGZnUXFfa0NNTUJkcE4zZEIxTUt4S1NnYXYyNEpKd0hDT2NYQXU4bkd1UDJSOHlkR2t6ZUotNElWeE1aTHlRSmFzM0hEeS13VzltZw?oc=5",
-        "source": "조선일보",
-        "published": "Thu, 10 Dec 2026 15:34:00 GMT"
-      },
-      {
-        "title": "브로드컴 AI 칩 매출 3배 넘게 급증… 삼성전자, 메모리·파운드리 ‘패키지 수주’ 노린다 - Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUGp1U1ZuMmxSdnFJdE5ZT01uYTg3YWJ6N2h3MV9SVlcwcGRtcnNHM1hYWV81SlRRanUtTllKVUU5ZnVVNElzY2lMNTA1ZVg0Q0NleGtDdzg3TGFkeWxqN1J6REYzSU85RGJZV0tZYk01aXlNYWJCZVBOQ1FWejF6QUJR0gGWAUFVX3lxTE1VTnJBX2NhUmRqMzFSMzN2NXF5OEdwWWUtNkJSRGtyWGlhMEhRNjRSMWh3ZTNyOXRzY0FhZTR3SGl0czBCX2U5ZTJpSjRxT2JJekl0MUg1cEhWVno1UU5FMGx2WVd4eEZQZWdrcmpDZmUtd1hCX3RITlJQUHpxNVMxN2RPVzR5S0huMjRxaldnRUZYYXQtUQ?oc=5",
-        "source": "Chosunbiz",
-        "published": "Thu, 10 Dec 2026 14:14:00 GMT"
+        "title": "\"AI 반도체 큰 장 선다\"…삼성·SK, 차세대 메모리 기술 경쟁 한눈에 [미리보는 CES 2027②] - 뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oN2lpVnZENENCLUJidmZmZmY2U0QyMzgzZ281dTVCUVdhc0VncFZnVjFfSFh1Z0ZBTjhOVnlEVV9YZm1tOGJoYVVPNm80VEdFT2x0UFhpQWdNQnFlaTE5aNIBeEFVX3lxTFBUV2VvT1NBTV9KczNvMXNlM054SnVyT3QzYXNOUElZREdqU29rZFRhalNWNjloZ0JqTkxZdk52aENuVUlhb001WV81emozR1M1dnFzX2dZeHd5cWRob2dNSEd0SFBjekVMNHdjUnBudXdBMEl1WlRSSA?oc=5",
+        "source": "뉴시스",
+        "published": "Fri, 11 Dec 2026 21:00:00 GMT"
       }
     ],
-    "국내 주식": [
-      {
-        "title": "[마켓뷰] '슈퍼 목요일' 선방한 코스피, 美증시 급락에 약세 전망 - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53aU12ZTRlT1gzVnV2QzZGT0JfZG8zSnhrTXdUbG1weGFtdDNTOFM1RUgtNnhlMENVOVR0Y2cwM1RVQ0hQazgzQVd5Rzd6UWcxZEw1NXZudHVEQ0HSAWBBVV95cUxQNTdIRFNUU1djTEtqVHJTMTRTeWV4NklqQ1FEU1lOMGFXSWJ1MXhZamI1dWdMbkN4ZEJqeS1rdkNOQzdidi1CZDFkRXVNS290WE4xamNMMTZBNVZKSzN4Rkw?oc=5",
-        "source": "연합뉴스",
-        "published": "Thu, 10 Dec 2026 22:56:49 GMT"
-      },
-      {
-        "title": "코스피, 5% 급락…다시 휘청이는 국내 증시 - 뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GZUdpSWl0eUJtTnJIY2dFUTZJbnBzNWdoY3BjRXA1MFZwNTl4U3phSlRwNFktWjN5cWJiNVRkTzdOUWh1bWY0NDBfMA?oc=5",
-        "source": "뉴스1",
-        "published": "Fri, 11 Dec 2026 07:01:13 GMT"
-      },
-      {
-        "title": "[오늘의 증시] 12월 11일 코스피 코스닥 - 뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCbGFfdzBEUkFPT1FpeHdxNk82RXZ1NDl2V2h5RHlwdENERnNRcFI2VWZQLTVDYnlwSzc0cG93dFlNLWlaZWpHR2xFNA?oc=5",
-        "source": "뉴스1",
-        "published": "Fri, 11 Dec 2026 06:36:36 GMT"
-      },
-      {
-        "title": "美 증시 급락·AI 투자 불안에… 코스피 장중 4%대 추락, 5100선 위협 - www.hidomin.com",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MFN6STdnd09MZjFzTDAxdnZVYUczX0Z6WjhLWkpVVGFuMG1GcGl2Snd6T09LajhwR3YxM3ZiREFPSE5CRFFDZVJ1ZXBuSE5WR1VwWG5GdWdMaTdXTUt3c3BIem1MVFEtd1E?oc=5",
-        "source": "www.hidomin.com",
-        "published": "Fri, 11 Dec 2026 02:48:55 GMT"
-      },
-      {
-        "title": "코스피, 외국인 1.2조 매도에 4%대 급락…5,100선 위협 - 산경투데이",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqU0pWcUxKTkdtdDE2bl9tSHFodzZhbFhKeFJrTVBHd1ZYZUZjc2tZZEZRVWV4bzA2S0NybUZGMVNKTmdoTVdfVFBOcE5yUGJNNlk3NzBhSkhZTEtuM3JnYXctaU5RS3J5cHBicmZSeDfSAXRBVV95cUxOeU5nbU1oOENIVkVYOGJIaDV2SldRbk55TDU1alJEWV95U3hhcEl5bGt5SjkwbW9wNFRRTHNyUVhxMWJRV3p5cGZhNGZfWlVVQW56ZkRhTUV3Ym1SRkg5WDZXcDFIaHpKREVQckw3LVlmVXJzMg?oc=5",
-        "source": "산경투데이",
-        "published": "Fri, 11 Dec 2026 02:39:12 GMT"
-      },
-      {
-        "title": "코스피 4%대 급락에 매도 사이드카…美 증시 급락 여파 - 서울경제TV",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lN1BUZjZ2azRxcEVwY3A4Z1J6QVJzaXY0UW9rR1NLUGdNN1Exa1Nwa3lWZTJpaTA4NVB6NmRUUU1sT1A2NEthcm9mZUFrNXZQMHd6bFRNOGpxZUNHY3dSZTA3Tk4?oc=5",
-        "source": "서울경제TV",
-        "published": "Fri, 11 Dec 2026 01:35:36 GMT"
-      },
-      {
-        "title": "코스피 '미 증시 급락'에 장중 5180선 약세, 코스닥은 710선 하락 - 비즈니스포스트",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBONVp4OFRFdXBVeFYyTlV1ZGdlTUZDVk81cmRWczZJc2tTanBVTUF2X3RnTGljVmZ4NTA0ZWJxX1ZsY3l4VHBhdnBfOHMwRlBxQ3lFb3o5cmxzcVotTnZubDVWR1FUaEVDZU94Uld4d1VNUWs?oc=5",
-        "source": "비즈니스포스트",
-        "published": "Fri, 11 Dec 2026 01:06:22 GMT"
-      },
-      {
-        "title": "코스피·코스닥, 장초반 4% 동반급락...美 나스닥 약세 직격탄 - 오피니언뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aM0NHMG10U2ZkNWs1djdZQ3k1MW85b1lqRmVPTC1VcEhiNm9UemNZcFA4UERfWFlNUTZwUHUwMjluRlZFZmUwaEVlTnY0YXJkdTVkb0gyWTNBZ2dSaE9qWlBnMFYwdHl5YzdTZU9YRnZIQQ?oc=5",
-        "source": "오피니언뉴스",
-        "published": "Fri, 11 Dec 2026 00:44:17 GMT"
-      }
-    ],
+    "국내 주식": [],
     "미국 주식": [
       {
-        "title": "S&P500 7,000선 시험대…나스닥 선물 추가 하락에 미국 셧다운 시한까지 - CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCeklybEZ3MU9PdWFwMngzTzBxX3Q4QnJRVm5fcXlBRzY2MF9VdFl4WlBLYWcyMEZ3OEE5SU9MUG51LTh0THp4ZlJodFMydUpUV0J2cTQzYUJSMHFJSUQzQl9zelJYZ0Uy?oc=5",
+        "title": "뉴욕증시 혼조 마감…반도체주 반등에 나스닥 1.09% 상승, 다우 4만9000선 하회 - CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9nbTBrV1RzMlUzdFNaT3ljdWxHSV94OGZoeDZ2RVBHSE5aY0JwSHdtbGRqajEwdV9ZY3I3XzducU1rRUpTY2FtNk5GWU9fRUhzcVZLelZycDlUelEtWlc5M1YxVUR3SGpF?oc=5",
         "source": "CBC뉴스",
-        "published": "Fri, 11 Dec 2026 05:31:37 GMT"
+        "published": "Sat, 12 Dec 2026 01:10:00 GMT"
       },
       {
-        "title": "[속보]미국 증시 혼조세…다우존스 528포인트 급락, 나스닥은 상승 - CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1HbDJlU0hUV0lvVmdQQl9Wa2s0N3B0cHhFUVRXSEZZVEtVOEVvYWtBREl6MkVOVEc3OGhRZDlRaS1DY3REOFRKSlhDVk42MXZkclVlTkRLU3hmZ005NnhOWF94dTFLYjJS?oc=5",
-        "source": "CBC뉴스",
-        "published": "Thu, 10 Dec 2026 15:00:00 GMT"
-      }
-    ],
-    "경제": [
+        "title": "뉴욕증시, AI 반도체주 반등에 나스닥 1.1% 상승 - 스페셜경제",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4VmNpYkxjbzFQM3ZtcVZiVnlQMi1RcklnS0lJMHRHaUlvSGszRjBrSkxxTTlDUzdzODBLS3pUckkybzFJb3d4RzFEWmxtRk5wSktScFBZYjBxRkMzZVQwQklfUzB1TjJKaDZyZQ?oc=5",
+        "source": "스페셜경제",
+        "published": "Fri, 11 Dec 2026 23:58:41 GMT"
+      },
       {
-        "title": "미 연준 기준금리 4.00~4.25%로 인상…한국 경제에 미칠 파장은 - 한국공공정책신문",
-        "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8xU0ZDd2NrRmUwSWl3YkxmbmFhSWRBOXdldVVaa25GZmJoMWxYUVlyUGpKSU9qcHJGUnJXM2NuY0xsejQ?oc=5",
-        "source": "한국공공정책신문",
-        "published": "Fri, 11 Dec 2026 04:36:59 GMT"
+        "title": "AI 쇼크 하루 만에 숨 돌린 뉴욕증시…나스닥 1.09%↑·다우 0.31%↓ 혼조 마감 - https://www.theconnectmoney.com/",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uREVRdVZjb2xhRmRpQUhkOXRpTGJWUXpzWmFTRzlubzc3dkRBcmtlNC1hZFhGTk1iT1RDOUZ4NDNYbkcyZVR2M1BteGI1M1FEdy1SWHlCeFRnSEJjT3dQeA?oc=5",
+        "source": "https://www.theconnectmoney.com/",
+        "published": "Fri, 11 Dec 2026 23:28:00 GMT"
+      },
+      {
+        "title": "[속보]미국 뉴욕증시 혼조세…다우·S&P500 약세, 나스닥 홀로 상승 - CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10eGhnYkh0RWU3VVp5QlZVSTNNWHhpcjl0NWlJV010X1F5WXBlanNWTHhkZUxZNUY1bDlHLU56UzRYMVlpNTE0U3lGZWdCYVpNNzgxTkJudjRicVR5X25vVnRYQ2xiLWVq?oc=5",
+        "source": "CBC뉴스",
+        "published": "Fri, 11 Dec 2026 15:07:00 GMT"
       }
     ],
-    "AI 기술": []
+    "경제": [],
+    "AI 기술": [
+      {
+        "title": "ABB-STX엔진, AI 데이터센터 비상전원 솔루션 협력 - 디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HSlVncDZPWGpueklBX0ZodHVhS1BISEVxNEZoMnc5OXo5MG1jTldrSW5uVGE3cmNjREIwYTRBaDc1Z0FxM2RacURrNTFtcVJzeDQ3V19na1JlamdXM1gtTzJnbWlpQQ?oc=5",
+        "source": "디일렉",
+        "published": "Fri, 11 Dec 2026 12:29:28 GMT"
+      },
+      {
+        "title": "전북 농생명산업 인공지능 전환 전략 모색 - 전북제일신문",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96MmZULWc3OS1DQzJnV0k1ZzVidmQzX2lNdHJlN2gySFM4NlZQajNXaDNDREJNRy1sZUxqRWZFdGVDR1FoWXdZVmhrOFJzc3ZVZ09lUXRDZHBGcGhBd3BUUTVvSzIzd3UwMUE?oc=5",
+        "source": "전북제일신문",
+        "published": "Sat, 12 Dec 2026 03:19:48 GMT"
+      }
+    ]
   },
-  "errors": {
-    "AI 기술": "HTTP Error 429: Too Many Requests"
-  }
+  "errors": {}
 }
