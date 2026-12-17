@@ -1,82 +1,130 @@
 {
-  "updated_at": "2026-12-16T19:01:49+09:00",
+  "updated_at": "2026-12-17T11:57:03+09:00",
   "categories": {
-    "반도체": [],
-    "국내 주식": [],
+    "반도체": [
+      {
+        "title": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자 - 매일경제 마켓",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56U1pyd3l3ZS1TckFkTngtdGdMaTJEc2xQM0t4SU5TdHFncEFjdXZFVkM4N25IN0hMeVZERmhueENsZmotVEJqeFV6R0ZIMFM5ZGc?oc=5",
+        "source": "매일경제 마켓",
+        "published": "Thu, 17 Dec 2026 02:21:31 GMT"
+      },
+      {
+        "title": "[곽노정號 시험대 ②] 범용 D램 '전방위 압박'···'가격·기술·전략' 모두 강화해야 - 서울파이낸스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Vc1luSndNZzEtQ2xid09xQ2tFUV9lVDU2WHV3eE9zbEpPanZOQ0wwOGNmXzA4OTh3OWdxUkgzTm1hQzNaX0YxT3BmSkNpNVppYUxxdW9UUUl3dUgyNGpjUndHSkNHbUE0cHc?oc=5",
+        "source": "서울파이낸스",
+        "published": "Thu, 17 Dec 2026 02:00:00 GMT"
+      },
+      {
+        "title": "삼성전자, 美테일러에서 2나노 HBM 생산…180조 투자해 팹 3곳 추가 - FETV",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91SVR6ZUJ3NTdMclpiZHE4bmN2TVhJTWRjXzY2ZGEtSDlSUjlTV0tnMjJPZXZpOHRySXR1ZlNnNXAtYmdWTjlDZm52bWd6c2lrYzIweG51dHRyTUlLdUU4TmtOZDkzYmV4?oc=5",
+        "source": "FETV",
+        "published": "Thu, 17 Dec 2026 01:37:46 GMT"
+      },
+      {
+        "title": "삼성전자, SK하이닉스 HBM 턱밑 추격…HBM4E 주도권 경쟁 본격화 - 파이낸셜투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uV0h3TzNoQXVZdFRYY0pfTFhrM0lEQ2NCSUotSDRSZ0JxNmxkbi1GdGtDSE5aN2ZQUXozQkRIZ2hLMF9JcUJFWHpqZ29MbGR3aEhPNmlWNmllcXJJSW5jcVFIUWxuVlhWekHSAW5BVV95cUxPd0tIX0dTdjhxMHNtWUd6U3ZiZnFSU2N6cHJ1N2UzazNhVWcyM2pFZFhHZkFVRXhHeHBQVHlZM3RzWDRmaFZLdWdvYVdua1ltdTh2QnBUMjU4NElFdzNvZTlHZl81M3dNeUsySS1TUQ?oc=5",
+        "source": "파이낸셜투데이",
+        "published": "Wed, 16 Dec 2026 23:30:48 GMT"
+      },
+      {
+        "title": "[아듀2026] 반도체 ‘분기 영업익 100조’ 시대…HBM 기술 패권전 - IT조선",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41NHU5V1kzdXJoYWRfZ3BYMFFtbTNpYWprY3VYUmhlenQxcTF2TlpLQVJnQV80VDY3cFpvV1dQTUktM0o3Q2JQNEZxc1djdEtRNHhldTV6TUo1OWNURUV3dnYzMlVfRkZnd3ZjYnhZM0LSAXRBVV95cUxQMUlYdGlQOEtBa1VBXzBXelhkekh6NmdkSnpNOUdDaXdHSGN5eU1NcFBqZDRPc3JhLVRnTXdnbG8zdURVSlRJNnprZ2NFbGpQdl85bk9rNXBPbUtURWVkdjdWOGJzUnlMcWlHb3RUdm1KU05Idw?oc=5",
+        "source": "IT조선",
+        "published": "Wed, 16 Dec 2026 21:30:00 GMT"
+      },
+      {
+        "title": "최태원의 뚝심·집념으로 일군 SK하이닉스 인수 15년...존폐 위기 딛고 '슈퍼사이클'로 보답했다 - 소비자가 만드는 신문",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lUDdHSUZOQVcyNy0tNjRVWnVUVUZ4elhSdDNDVlkybTA0eDkzWEJqUU5iNnNwaG92MXZXQTJZU3BIR09Fd0lZQ1ZaRnZGLWEyMDljTk93WFpLc1ZqdkRwcUJGZXVFT3NoTkJqbEs2Q0JZeTg?oc=5",
+        "source": "소비자가 만드는 신문",
+        "published": "Wed, 16 Dec 2026 21:13:00 GMT"
+      },
+      {
+        "title": "\"2028년 감익 우려까지 선반영\"…내년 삼성전자·SK하이닉스 재평가 기대하는 이유 - 뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQmM5Ny1CbFZZSVZPcVlWWU1DeE5jZG5abXpmZ1JDWDVZSWc1bGtXTHo2VmNNb21GX0dldy1BSjdHb2djaVFhZThIQktPWWEzcDFVdDFPNVZkdW92ZGk2Z9IBeEFVX3lxTE4wZlJYaVVFZG96VFdrNVR2V2Y2d3BlZXBKLWpuNHBWSWlmWWNZNUJFb1Zzd1FXNHd6SndxWTR0X1ZKREZobW56aG1rZThkSm9BMTZFTzVzMkhONkZMRmlQZkd2U3E3QVk0X0J5ZEFIU2ZrSE8xWFd3Yw?oc=5",
+        "source": "뉴시스",
+        "published": "Wed, 16 Dec 2026 15:00:00 GMT"
+      },
+      {
+        "title": "[2026 연말결산]삼전닉스, HBM 격차 좁혀졌다…빅테크 수주전 본격 - 메트로신문",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VZ1JSaXVFNDVmU0RtVWd5emRwY0J6eURZTF8xalNtZy1KVEliTWwzdkxDaTE4MVcyaU1fSk5XWFYwOE5jclpfTmozcFFHTzZKUm1ZWF9rQTgxMGc0cVdVeA?oc=5",
+        "source": "메트로신문",
+        "published": "Wed, 16 Dec 2026 06:55:26 GMT"
+      }
+    ],
+    "국내 주식": [
+      {
+        "title": "美 반도체주 일제히 급등…코스피·코스닥 동반 상승 출발 [개장시황] - 에너지경제신문",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XRGdJZG5JYTd3VWp3dXU3MEhXUklGaEM1b0ZnLTJDV0tYOTM0OHVfM2huTmJlbGk1T1c0Z2pLbHpMYkJUMVEzVmtTT3JMVU9fTXRrX1lOT2VZb3M?oc=5",
+        "source": "에너지경제신문",
+        "published": "Thu, 17 Dec 2026 00:25:07 GMT"
+      },
+      {
+        "title": "코스피·코스닥, 장 초반 1%대 동반 상승…美 반도체주 훈풍 - 더팩트",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rLWRDUUN5Z3FQSVBFZWd2b3dXWFRCRG1ZTGRCMllMRHZzVWFvNmo0YkNOaEtLZzk4M1JhSDRqOWN0TkhIMWJ6cVZTODNtOHMteUVjYTBVdHhLQdIBVEFVX3lxTFBSOVBvMUhEdW41T0VwUVB4ZFl2V1FwUnVSNXFyYUhXeDh6cE9UbWdldkdnM2VJWVJTR0IxNTRucjhUM25YNF9GZG5RbGhJcXZ0VlVOeg?oc=5",
+        "source": "더팩트",
+        "published": "Thu, 17 Dec 2026 00:20:46 GMT"
+      },
+      {
+        "title": "[속보] 펄어비스 주가 10%대 급락…코스피·코스닥 동반 강세에도 ‘역주행’ - CBC뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0VjRxSnBwbTdZaHhLcVNKWW9MU0VMRnlnVFQtdXhkZmswa0wtRjhENmYxLXdrZmVOZVgzNGM2WUJvTklxbjlPdXlhdTkyY0FfR0J6ZVpqRWh2UWkxb28ySElVdy1wZHRO?oc=5",
+        "source": "CBC뉴스",
+        "published": "Thu, 17 Dec 2026 00:11:53 GMT"
+      },
+      {
+        "title": "[2026 증시 실록] 1월호 국내편 | 현대차가 달리고 반도체가 넘었다…코스피 첫 5,000 - https://www.theconnectmoney.com/",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TMV93Rk81TnZ1VTZQYjhrOTJZb1g0Ym54Y2gwWDgwNTdHMEdSOUtSTmpvd3lseV9GSTVOdnpVSk9tNzdMaUNKbkN1UVIyN01MOWFWazQyR3R1bkxGT0dtWQ?oc=5",
+        "source": "https://www.theconnectmoney.com/",
+        "published": "Wed, 16 Dec 2026 23:36:00 GMT"
+      },
+      {
+        "title": "[AI MY 증시전망] 美 반도체주 급등에 코스피 5200선 회복 시도 - 뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcEEyQjlJTS1HREpzSlVtQllYQ0V2NHlxTld6M3dCTzdSRW1EdmtYRlRXTXJJMk9oVEJlcEJKOHZfZGszd1NBRDA0d1VLMXdURnJETXU4Skl5ZVFR?oc=5",
+        "source": "뉴스핌",
+        "published": "Wed, 16 Dec 2026 23:14:00 GMT"
+      },
+      {
+        "title": "엇갈린 코스피·코스닥…하반기엔 코스닥만 오른 날 더 많았다 - 이투데이",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SbTEwQnN0YkEzY3JLa1BnN2JCTHpoWE8teUFDd280OVpqOGFTcjFuLUZaNU92V1BiSGFfdlEzcmw0T0k5ZmpOSlR2WlVGQ3U0UHdvbA?oc=5",
+        "source": "이투데이",
+        "published": "Wed, 16 Dec 2026 09:00:00 GMT"
+      },
+      {
+        "title": "4862까지 밀렸던 코스피의 반전…반도체 저가 매수에 5039선 회복 - https://www.theconnectmoney.com/",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqN0VNWjI1SC1pSnVRZEhIZVJVYV9DakRKcjM3NGloemg5dzVnQXpLRmhOa0hQeVlKNXBmTGRmNU5JWUxKMGdnUVpTT2Y2bkg0Um9JWkZiNDFqeE96bWRTbg?oc=5",
+        "source": "https://www.theconnectmoney.com/",
+        "published": "Wed, 16 Dec 2026 07:17:00 GMT"
+      },
+      {
+        "title": "[마감시황] 코스피, 저가 매수세에 0.59% 반등...코스닥은 1.08% 하락 - 한양경제",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdDVaQ0RxOWwxMkZoUmJjYWZvOFVyZkhQdS1ZdWJRbE1mbk1mSklxMmt0WnlIYkRZeEJzeW0xQ3JXSTloZnBuZFRVd0RPX2VZU0Y4OHhWbmVUd0tCZmEzR3pLQ1Q0eEM3MU5FRFNHdmwzZw?oc=5",
+        "source": "한양경제",
+        "published": "Wed, 16 Dec 2026 07:13:54 GMT"
+      }
+    ],
     "미국 주식": [
       {
-        "title": "AI·근원PPI 불안 속...미국증시 '하락', 다우·S&P500 '뚝' - 초이스경제",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kOGdOUmN1SnRQMGhVeEVTU0VUSVp6QnRXTUJYTnkwaGxOeEU1bkE0NGRFa2RfU3RoWWF3Q0dXN3NyUmxrekZVWm1YbXB5S0k5UmFOdko2R3hzRk9ySldoTkhFUUtwb1ZZRjV1OU1nY1nSAXNBVV95cUxQVDlIdGxVVEd5d3l5S3QyVDIxX0ZCMVB5YklZd3g5bUJYdDZGbHBxb0NPWEJHUW1NZ0lEb2ZsRjZxbGN4Vk1xUVAyMFR6WGFReUY4STlaQU1ubGt3bnMxZ00ybVBfSGhCand1U3k2ZUEzdDFZ?oc=5",
+        "title": "다우존스, 5거래일 연속 하락 마감…나스닥 1.48% 급등 - IDNFinancials",
+        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOVjNIX2Vkd3FadUR6V055WmNZNTU1ck42bDZCbHFzT01PT1A0bno3RDU3WHg5Q1RxbzJYdWFXSUxILWNUWklldkJ1bHR3b19VT0ExZnZaY3VQZ1A0UzM0aG1uMGtDRXIyRFFSQ09QeWVmSFh4SGlfenJSRFRNRVpBdGlFR3d6SWhwMDk3aWJuLWpsbDF3ZFlzcDFOcHQzdWo4ZzhDaFdKNl81VVVTNmFtZE5FN0NkVlFZbDREb2c3VWxkRGk2aThGdTluNnpSU296ZlhXMnROdlhENDkyUnpxaTRoTFp5Zi1OWGpZWURNaVlzcG9sMzlrQ0k5M21qQmV3TjNPa2lVSFByWk1NUEV3VXgwTHI0eFh6T3dNQ0tGa2p3anNhckUzN2tzYVE4Qnc0ZzY2RU5BUElHUWJiZWc?oc=5",
+        "source": "IDNFinancials",
+        "published": "Thu, 17 Dec 2026 00:30:00 GMT"
+      },
+      {
+        "title": "[미장 브리핑] 뉴욕증시, 다우 강보합... S&P 500·나스닥 반도체 강세 - 센머니",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zLW0tY21FdUJ6QktUTmNOZE5VR2RtZkJaQXhMSmJxak1DeVR0QUE4U0Y5TGM3a21zbWNyRHpWaElkeU92TkYtZDZMREhpWkctZUp6STUwQkczUFExcjdodFR2UVNRemRaWjdubw?oc=5",
+        "source": "센머니",
+        "published": "Thu, 17 Dec 2026 00:10:51 GMT"
+      },
+      {
+        "title": "마이크론 '훈풍'...미국증시 S&P500·나스닥 '껑충', 다우도 '상승' - 초이스경제",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UZ1FEc00ycUtWTlM3alZydUowOEtaOGNhMm4tQUFBaC1aV2lJZlE3RzU1czVfaDhjTjJvYmhEdkhZMGtsU05Ga2xhWk5McUlsSmRzQTBzLWdzc1hvRXVFdzRjUEpMc1pNS2RHLXI0S2rSAXNBVV95cUxORjctcEc0REZtZll6Ri1PcVc1V21rSzZVdW5uRERPNzBzMkI0OFI3bzA2amZQWUJPR3NPT0hKXzkzbUVFcWVzMlNLaEg1OHM0cGx1cmVhaFd2YWxRZXRiZWJQU1RGZjdWRkhuUUVsdEg5OWNv?oc=5",
         "source": "초이스경제",
-        "published": "Tue, 15 Dec 2026 22:55:14 GMT"
-      },
-      {
-        "title": "[속보]뉴욕증시 3대 지수 일제히 하락…다우 786포인트 급락, 나스닥 23,100선 마감 - CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxLTRWN0J5UHVUU2xYa1g1Vk5qVm1VOVEwcDhkeE91SWRVS1B1NmE3Vzl2TjJqNFRfMFJibG1OUnVjMk9WYmlfTVBxbXJLbzZWMS1ndFQ5U2tTelVENDVFWjhwVEZKMFNR?oc=5",
-        "source": "CBC뉴스",
-        "published": "Tue, 15 Dec 2026 21:35:28 GMT"
-      },
-      {
-        "title": "“국장은 안됩니다” 증권사 속내였나…미국 ETF 줄줄이 출시 - 매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uRkNHRXZlcFNoaEI3eWVzX2tKRGo0eFJLQ1FKWUNJaGZZTE5ON0tEX0hnTlcyV1ZFR3dGVHNkcG03dl9wQmhjb3Fya3FndTQ0MGc?oc=5",
-        "source": "매일경제 마켓",
-        "published": "Tue, 15 Dec 2026 21:03:13 GMT"
-      },
-      {
-        "title": "[속보]뉴욕증시 장 초반 4대 지수 동반 상승…나스닥 0.69%↑, S&P500 7000선 상회 - CBC뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wcXFURDRBckV3SmNuX2U3VmFtWUtFTmRaOHlrOTRuaXZHX19aSHgtWTJqNjVUS08waXdhaTlQT2s4bkNtTTZZWFZ5YmJMckxQYVgta2pQS01GS0R3Wl91SXNvek9mcUp5?oc=5",
-        "source": "CBC뉴스",
-        "published": "Tue, 15 Dec 2026 15:00:00 GMT"
+        "published": "Wed, 16 Dec 2026 22:33:37 GMT"
       }
     ],
     "경제": [],
-    "AI 기술": [
-      {
-        "title": "한화 건설부문, 데이터센터 시장 공략 강화…전력·냉각 기술 개발 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MaVY1ekh5ck1VN3VFMThlME9IeFI0dk9UVWVONnNpSWdTZUZJc2lJRVJrSWhKUjN2S1ZWa05EVFFYYmp1Q1p0VmdFQWUwZGhhZVdqcTVzczJqOWpGYnJUUk9WcnFSeEc1MVHSAW9BVV95cUxQX25DZUIyQ3psRGdqbHd0djZmTW9CaEdPUURDd2ZBQVR5ak0wNzdwbmQzd3YzSFlZS2xBYm5WOWlZZ1NzSDV1WHRPNFNfV1FMaTRUMGxfMnB1Nzd6MVRYUTR6WHFYdzFrVTBtYUtWeU0?oc=5",
-        "source": "머니투데이",
-        "published": "Wed, 16 Dec 2026 07:24:03 GMT"
-      },
-      {
-        "title": "한국도 구글처럼 AI 모델·반도체 함께 개발…데이터센터부터 로봇까지 - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUM3bXBiaVF1aEpOS3VEeEotaWkzSTFVa09LSlhFN0lLRGhvRlhHRVVfXzlKVVVmdHkyTGxGLVM4Q2pEYlc5VnJoYldVYnltNmZwelVFTEJjSWx3WElzX2JZY3BTdkVxbjBvRVU2NWphYlhjU3lXVlhhX1JQUTYwNw?oc=5",
-        "source": "이데일리",
-        "published": "Wed, 16 Dec 2026 06:53:25 GMT"
-      },
-      {
-        "title": "ST, 픽어드밴스드 인수…AI 데이터센터 광통신 강화 - 디일렉",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRXNBdDFMUjNFRWZiM0hZODRaYTVfMWl1QzhZTWhYa3lFS2kycEtpbUhFczZQeVFnTEFMek9UYlJEV2hNQXlGbFFIdTZGRHY2UGdRaDk0b0ItYnFENWdLbzJoc0tYZw?oc=5",
-        "source": "디일렉",
-        "published": "Wed, 16 Dec 2026 03:49:47 GMT"
-      },
-      {
-        "title": "한화 건설부문, 데이터센터 수주 전략 다변화…시공 넘어 에너지 기술까지 - 파이낸셜포스트",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZNkJVM190RVlUel9DanlJYnNLS2pZVVM2b01XUWd4ajFvb2lLeTlUbEh6UmphSjdYcFFMVW5LUFl1STZIajJjVnFGX3pLMTNIUl91TW9OMEFlTVJha0o5Mm9CaWMwQjd3VzMxbjliaG1fQy0x?oc=5",
-        "source": "파이낸셜포스트",
-        "published": "Wed, 16 Dec 2026 07:19:43 GMT"
-      },
-      {
-        "title": "정부, 내년 국산 AI 반도체에 4256억원 투입…기술개발부터 구매 수요 확보까지 - 중앙이코노미뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE03amctbl9xRnptSVhOa0lkWWZqcEE0V2RFSGNocGozVUJwTjlENVFUaHd5ZDdjWWdIVUtWWjNlVmpfa1lpWEZfLVVsa2Q1VFlfODUtRmJOSzRoa0laaXVJbG15WFpKZXZkdWVZSFk1V3F1UQ?oc=5",
-        "source": "중앙이코노미뉴스",
-        "published": "Wed, 16 Dec 2026 05:45:00 GMT"
-      },
-      {
-        "title": "스텔라 크리에티: 인도네시아는 세계 AI에서 전략적 역할을 맡아야 한다 - IDNFinancials",
-        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxNVVJKWE1xZUtyTE42M1RvMm1hNVVjbkFPZkNEOEpLSFZBUE90NnNqOERMV1lmNEY1M3JNTFdxUG8tMmtGNmY1T2F4bkhtUTc5VGJSaW1hSVA1d3RLM3RSOVlfc1BWOHVKOGF0SVdSRy04WF9pMW00eWduaEM5Vy1YcE5nWG1tX3RTZVM1S18yWjNrLWxJZXB4WnlNdW5wVlh4bG0ySW45U1B5VFBiR0doUnpqZWE5dmtpT0d0a21IQk5fTU5aOEZ3RmtoZWdPNjBUcnNHajJfcHBOWnVSZVMtdGp2VDR2NjVrNEdibmx6czFOOW9VLUJyM0tMYng5Y2VKdkVUY0VneWh1M05MQ0hWTWpwZ2NfODVEb28yTUd6Vy10TWdXSGYtS196eVdRY3dpMENlTHhVRDljaG56TmEyblc5TUV3TEJRRFRuY1kxQzhqb0JOa0g0Y05tbkQ1SlB3RzVwYnFBdVp5QllqckFlLUsxVGc2YkJRNmZIeXhaR0xleUcxTXBQbmNnMjFQWHkzTGo5QUZmSmdYXzV2V3JmSUNUT0xiVkhPNDlPRUhsZnVCZE9w?oc=5",
-        "source": "IDNFinancials",
-        "published": "Wed, 16 Dec 2026 05:10:00 GMT"
-      },
-      {
-        "title": "\"단독 칩 성능 넘어 시스템 효율로\"…IITP, AI 반도체 R&D 청사진 - 지디넷코리아",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTGI4Z2RKaVRINGllVmlaX28ycXJOTWpOMUZlN2NLY0VBcXAxLWl1NkNQd1NHTzZaU25jUFJCWXpjS29JTGxEZjNpLTJTTHR0cVlJeU5n?oc=5",
-        "source": "지디넷코리아",
-        "published": "Wed, 16 Dec 2026 05:05:15 GMT"
-      }
-    ]
+    "AI 기술": []
   },
   "errors": {
-    "반도체": "HTTP Error 429: Too Many Requests",
-    "국내 주식": "HTTP Error 429: Too Many Requests"
+    "AI 기술": "HTTP Error 429: Too Many Requests"
   }
 }
