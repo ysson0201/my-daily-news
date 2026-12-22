@@ -1,154 +1,207 @@
 {
-  "updated_at": "2026-12-21T10:45:54+09:00",
+  "updated_at": "2026-12-22T12:38:56+09:00",
   "categories": {
     "반도체": [
       {
-        "title": "삼성전자 올해 영업익 70% 범용 D램서 번다…HBM은 한자릿수 - 연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03ZWdEZkNpMXFUTlZHY0d4bVBybmNvOXNxMFc0ai1TNUVTbVQ5cHF1blRGQ0xWNWt3S1BkbU9MQjJ1ei04OUhpV2sxWFQzOWVLOWJ5bGxpRXktYjTSAWBBVV95cUxQYllzay1NMUdya18tY21DenJ0S2cya2JsTFhRcEYyVDlVZGlDdHRORjZZdy0tUjh6VDU3SzNhUlJHd1dLam9zMzdaSm9yWWd1ZDhQOV9Nb0NJa0Y2OUlTZE4?oc=5",
-        "source": "연합뉴스",
-        "published": "Sun, 20 Dec 2026 21:09:00 GMT"
+        "title": "삼성전자, 내년 HBM 점유율 40% 전망…SK하이닉스 제치고 1위 - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOTnlVTmFCQzJDY1ktRHdVZlgxLXV6VW9OUU9LODNIUUJqMVhZamVxV1dhSDAtekN6b1h5a0FIeVVrdVk2cDY5T3pGSjk2Nkh3bGfSAVNBVV95cUxOQUc4bGc3SkxYcHZxUXdoWURlQTNqSWlIUUd1LVhFNTBWMTVKNnNWUDFmZFU5dWdyR2dSVG9YTngyMXFVeEdwMFlNWXVPbEg2MHV6RQ?oc=5",
+        "source": "서울경제",
+        "published": "Tue, 22 Dec 2026 01:20:07 GMT"
       },
       {
-        "title": "英 이코노미스트 ‘올해의 경제’ 한국 2위…슬로베니아 깜짝 1위 - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXVoaGhrX3lwekczbDh2WG1aWUxGeUotNmpOZ0ctS0h2V0tOQjM3U29yOUV0SFhJRVZFSS02bG1sbHZLWEU4Vl9kVmlNUHNZR3RvU0VmbS1UNk5qcTRMbkFHM0oxM1NlLUU3SS1zRmNNcklTbXdIMHVzWVZCTV9HMA?oc=5",
-        "source": "이데일리",
-        "published": "Sun, 20 Dec 2026 22:29:30 GMT"
-      },
-      {
-        "title": "'내 삼전닉스 어쩌나'…중국 잡겠다며 美서 나온 초강수 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWGFGT2FMcEQ4VFVJYXVWVTUxY1BLdEllNWJfR0VGWEVodGV2bmtXOU9KOGZWalNzYmNVU0xMdTZ5TzVFNHZkTnd1T19HV0IxNXBmdnhTa1E3QQ?oc=5",
+        "title": "[단독] \"메모리 수요 여전히 강하다\"…삼성, AI 불확실성에도 HBM 증산 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPOGtaOUhwY3lSY2h2QmJBcWxqNmdwbmNmU0tKQkVuWTVwdEpMY1djN2kzMHE2dGRZZVQ5NXROdHNuZHQtd3BKNnRjM1FaaUc3Ukk4b1VUZmRoUQ?oc=5",
         "source": "한국경제",
-        "published": "Sun, 20 Dec 2026 09:19:59 GMT"
+        "published": "Mon, 21 Dec 2026 08:51:57 GMT"
       },
       {
-        "title": "“2028년까지 메모리 공급 부족”⋯KB증권, 삼성전자·SK하이닉스 최선호 - 브릿지경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90cUdaUTY3YnA5cTY5X0dUNXlUbEQzQnJrdDNZNVlpTFVqYU95eVRmVzRhQmt4NXEwTDl1bGd4SGVxbE5URFU1RFQxd25lNlNNNnNWTDlocFZLUQ?oc=5",
-        "source": "브릿지경제",
-        "published": "Mon, 21 Dec 2026 01:08:00 GMT"
+        "title": "[단독] HBM에 20조+α…삼성, 물량 총공세 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdlRSYm5sWVZyV19xRHB1cV9zN1MwQW04ejhldW5SRUJOM1F1YmpSRzVrS2tDeWRpcVV4cjFjZGZ5YjV4QnVXYlM4b282U2ZRdDhGcmFwaTF1Zw?oc=5",
+        "source": "한국경제",
+        "published": "Mon, 21 Dec 2026 08:51:15 GMT"
       },
       {
-        "title": "삼성전자, 올해 영업익 70% D램서 번다...HBM은 미래 수익성 방어 카드 - 중앙이코노미뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyZGFOd0dWMUhJRWFCUk5uYmZnV3RKbi1ZcE1RekM5NE1fZlE3S2VwUS1GX2lHc0JzMjNVdzI5cTdVemNzMU9xQ0JLcmNzZUxLQk5CTW5QSUZvZUZ0OUhTZWhuVUl2T3E3MjlIZnFNLTZ1UQ?oc=5",
-        "source": "중앙이코노미뉴스",
-        "published": "Mon, 21 Dec 2026 00:06:33 GMT"
+        "title": "메모리 부족 2028년까지?...KB證 “삼전닉스 여전히 최선호株” - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBONnRUU1V0bnRhbS12RHltYXlNWkJnRkk5NjBZYmlwOGpXNEVjWXI3cDU2b3QtLXVrX1kwSzA0M29EaTFCbzZrRC1LdzVlWkFTSlVhc1RB?oc=5",
+        "source": "매일경제",
+        "published": "Mon, 21 Dec 2026 07:06:42 GMT"
       },
       {
-        "title": "[연말기획 / 반도체 호황의 몫 ②] '투명한 성과금' 요구···사정 달랐던 삼성전자·SK하이닉스 - 서울파이낸스",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UcElRMkpuVTZiMmJSM1dIc3B2X2pRTVJMSFdWaUI1MWZMVV9IU1hxdzVDVUVabzNZaEF5UnQ0VEI3NU92YVM1Wk52Q3RKZktDaFAtcHE0OEx2ZjlpdHVJbE4wYjhOZzQ4WXc?oc=5",
-        "source": "서울파이낸스",
-        "published": "Mon, 21 Dec 2026 00:00:00 GMT"
+        "title": "\"삼성전자, 하이닉스 역전\"…1년 만에 '파격 전망' 나왔다 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxTFpyOF9NckRQRE5uYVYyang4SmRTQVYwMXl2S0VMbHd5MHNtX2JPQ0pqUTVYZXhJYWdZTTFmREt5OWQxWWdLZ0pmUF93bHdHVVU2c3VmbGNiZw?oc=5",
+        "source": "한국경제",
+        "published": "Mon, 21 Dec 2026 06:26:08 GMT"
       },
       {
-        "title": "범용 D램이 영업이익 주력…HBM 2028년 이익창출 주도 - 코리아리포트",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41N1ljN2hVNERYMVlSZ0JKYWl5ZzdkSHEyTVo2c19Qdy1RSFNGdHdzZzNiWFRkSjZwd1RtcnI1ZkN2U0xTSXZxSm04NjJwUFc5VHNIYi13dldaaklhUy1YQmpfaUpjNllVaHdoRXdIcEk?oc=5",
-        "source": "코리아리포트",
-        "published": "Sun, 20 Dec 2026 23:49:02 GMT"
+        "title": "\"삼성전자, 내년 HBM 출하 점유율 40%로 1위 전망\" - 디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sSDYzZ0ZYaXFTN01BRDdZbENvTGZjQ1V1U1l3QXpySTN0Tk9WZEM4NFB0bDU2SmVmUld1V3ZxNXF2QkZiS0VzRTFqdTh3R3djNnJfNm9ZUGRDTThaZ1hCMVFfVi0yUQ?oc=5",
+        "source": "디일렉",
+        "published": "Mon, 21 Dec 2026 07:49:31 GMT"
       },
       {
-        "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···AI가 바꾼 반도체 지형 - 폴리뉴스 Polinews",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kQm5VLTk1d0U2bFJNVXFzaFlLRHhRZVpkWk12WkRfNkUydXV2eG9jSTFmbnF4bnVCNDBSNHR1OXJpMDAtbzYta09BQnYxVllRclFiZHc0UmZnaGNIZXhsTWZDZU9ZOEtVR2xyLXBn?oc=5",
-        "source": "폴리뉴스 Polinews",
-        "published": "Sun, 20 Dec 2026 23:30:00 GMT"
+        "title": "삼성전자, 내년 HBM 출하량 1위 전망…점유율 40% - 디지털데일리",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzQ3lsMWRaSmZWck5QVzZPMmszVFQxSk5JQmFGLVZUSHFGb3c5LUJXV0ZDdjVuMEZhUlhkVWdEM0Y0OVA1U19DcWItOVF4OW1uSm9wTmV5Y2g3d2FfXy1fR2pn?oc=5",
+        "source": "디지털데일리",
+        "published": "Mon, 21 Dec 2026 07:38:56 GMT"
+      },
+      {
+        "title": "美, 中HBM 굴기 막는다…TC본더에 하이브리드 본더까지 수출통제 추진 - 디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92UDY0UlhDdVpaMnpEVDkwVUt4TW9BMko0d3MwZkdLOV9MN04xaEN1YUFhaUNHRjMtdlNvOU8xWFNIa0FQcFdHeDdva1RlZHYyZ0dYT19YMG12M0xuOElGSnlDZl8xdw?oc=5",
+        "source": "디일렉",
+        "published": "Mon, 21 Dec 2026 05:44:13 GMT"
       }
     ],
     "국내 주식": [
       {
-        "title": "산타랠리, 코스피 말고 코스닥으로 오나…20년간 17번 앞섰다 - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY0M1MmwxbElwdnl6Q1ZZaVNfd0NoV2ctMlVRRC10dnZGaEg2OFl2MVRaaldJWWNUTmZ3UHVEOWlBUlJDaU9ad3JieUs2Q0phSXlTclgwbExUdWp6WVNwU0w4c3Zudi05Q3VSelMxTm5PSzlocFBBX1d3dFNLb1NoVw?oc=5",
-        "source": "이데일리",
-        "published": "Sun, 20 Dec 2026 23:37:42 GMT"
+        "title": "증권가 \"올해 산타랠리, 코스피보다 코스닥 주목\"(종합) - 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyRVlBdGdnVFdDeHpfNEpQUTV3bTFabVEwRWlaZW1wSDlhaXhDOThBbUVlbzFQb3FqblBZSFpXd0c4aUhQYmZoMHFVUWlnZzJISkZGV29yOFFXa0nSAWBBVV95cUxNRkxvZ2dFRWFaM2NGSmZOMUxzWGJocUJ4YzRTRFRTZnFsYnk5bFEzNm9GRkRmNE9Gem9kR0xINVZkVFA5dGprd25jcm1XLXh2WFlDbFRna1VVY1lBWU9WNWM?oc=5",
+        "source": "연합뉴스",
+        "published": "Tue, 22 Dec 2026 00:20:35 GMT"
       },
       {
-        "title": "코스피·코스닥 동반 상승…코스피 5200선·코스닥 2%대 올라 - 인더스트리뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWekhFQkdoQlN3ZWRic2wwZGRyNnVacW95T3N6ODZPVDd6UE4xUnNHdldSMUN6UGc3blZxV08xRXFTWlRKSTFjRkRDVld4c3FRUV9hTGNUU05acWMtTS0xSlZjclY2V1JnazZGU2NlSEhTUQ?oc=5",
-        "source": "인더스트리뉴스",
-        "published": "Mon, 21 Dec 2026 00:59:59 GMT"
+        "title": "유안타증권 \"산타랠리, 코스피보다 코스닥 주목\" - 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91S2NmcVEzcDdYbWswcm96M1I5UHVFMG5KVGd0bUwzamdJa2UweUYtckNONVloWlJOQm1tQWFhcUlkZjlPOEpid2dUaFpOcEtPWTNQWnNEcTJyblnSAWBBVV95cUxNVEdNNFdLQ1hmcWttbUc0U09YMmJQdTJlcHA0UzV1ajEzYWpBc2hwWUhQSHNiS3lsd1V6U002NkFqdmpob3I5V1hYdHBOSHNyYlp2TllQZ2gxdGotcndreW0?oc=5",
+        "source": "연합뉴스",
+        "published": "Mon, 21 Dec 2026 23:47:03 GMT"
       },
       {
-        "title": "코스피 장중 1% 안팎 상승…외국인 12거래일째 매도 - 스페셜타임스",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBLXRIZFNPRlFmTnVXbWctaTFmX2t3RlAwVmN0YW1EWGRweDFEb21TT3RlbEptTlZzTDdpTTZvQ0l6cmFqYlVtN1M5YWZ2N3pxNEtyTnl5N2FrQ0VsbHdkZ0ozRVRMRW9UTVlmaWNUWm1HbDg?oc=5",
-        "source": "스페셜타임스",
-        "published": "Mon, 21 Dec 2026 00:59:29 GMT"
+        "title": "“코스닥, 연말연초 코스피 앞설 듯…변수는 美 연기금”[줍줍리포트] - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiRDRGeW5Xd3dVaVdrQU8zUlpzR0hiSng1VUstZVpHaUFfcjRWX21YU3hhR2ZvR3d3WjRBb2dpODhEcGotMUsyM3pJOWN4VTF1RGfSAVNBVV95cUxNUEZXdjZRNmdDQklWemt2dW04d1FzQUg0ZGQ1REYydjI5MEJjdkdla2FFRHdlRV9KTUpzRWZsUUlMaW96MUNUaHZXc1dNTzkwakphTQ?oc=5",
+        "source": "서울경제",
+        "published": "Mon, 21 Dec 2026 05:36:14 GMT"
       },
       {
-        "title": "코스피, 장중 5200선 등락하며 강세…코스닥도 1.6%대 상승 - 전남일보|진일보",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE11Q0pkc0QzWklVbnlObjlGUldCOGJMZlh3S1BZN0h3ZjY4Z0NTS1N1NXRMeGxVclR5cGFqWDJpUEdqVnRMUjNlYzVUYnNSaUF6WUc1eVp2MjB0MU9GRFpFRHJWREp6a2c0dWR5TGtaNA?oc=5",
-        "source": "전남일보|진일보",
-        "published": "Mon, 21 Dec 2026 00:56:21 GMT"
+        "title": "美증시 훈풍에도 코스피 1%대 하락…칩 규제 충격 - 엠에스투데이",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WOXhkMGpPdUhZQWJGbFNaU2hjOTBuZkJJNGFtZkJsT3g0ckxUQkFlU2RyQUZGRW9CSnhiYVpELU1CSlR5cmpCZUZTamw4WjNYMFBRTEtqUGV1ZjU0QkFFS2lreUtfQkd4QU9NQ9IBcEFVX3lxTE5Xb05ZMGczQ0RtQVI5MW9VYWdicjNlUE1fcVg1b0FHTjgxTlBLT1F4ZDR1d3lhM3phbkVETzFpcldOd3FTZHN4SjRiUFYyV0JFb1duX09XajZ3bjlIcVJsVlpLXzllNmh2ZlZWY04wMFk?oc=5",
+        "source": "엠에스투데이",
+        "published": "Tue, 22 Dec 2026 02:01:57 GMT"
       },
       {
-        "title": "[개장시황] 코스피 5202.09 안착…코스닥은 2.40% 뛰어 - 자본시장뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5VnZ4Qkx1M0FaVDVRaUhhbExtdnAyT3dXZVVvLTFOU0NRcWdSRXJId284TEtGV2pyNnc1azJ6WDc3emNZVUExTnZKemdPcngzRnV1WUt5MHgzSlUxNGVHZmVkcFZIUFBy?oc=5",
-        "source": "자본시장뉴스",
-        "published": "Mon, 21 Dec 2026 00:55:00 GMT"
+        "title": "코스피·코스닥 동반 하락…외국인·기관 매도에 코스피 5,210선 - 뉴스21 통신",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRejUtOVpKVVZLYXBFXzZSNzVlX3o1S01WcHRVenVwdnZ4bERKRnJZTkZyVjhGRUotcWJxbkpva1RRUEVIMkRXcHFYYjhTaFpzbHgwNlhR?oc=5",
+        "source": "뉴스21 통신",
+        "published": "Tue, 22 Dec 2026 01:38:57 GMT"
       },
       {
-        "title": "연말 ‘산타랠리’ 시동 걸까…코스피 장중 5200선 터치 [시황] - 데일리안",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1b1dKaHd0VjBWNVVjb1lYMU9vYnA1RHI0a2taaE0zQzBYTWU2RV83ZDBWZXZCQ1U0RHViSldFY0ZiZzktT3lFTkp5dnllTjZnTURyZA?oc=5",
-        "source": "데일리안",
-        "published": "Mon, 21 Dec 2026 00:55:00 GMT"
+        "title": "연말 매도세 걷히는 코스닥 '산타랠리' 기대 - 세이프타임즈",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oTXpleTBoRVpFbG15S3o3YTdsX2tMMEZQMkJWUmlEXzc2Z19XVFE0VXlnRlNvOXFpNWJqLTU0cmNEWmRFWjloSU9JRmE0NUo0V2dtOFN3TmczcTBEdlltLUk4QUtXWXdzS2FFTFQ2UdIBc0FVX3lxTE00UkhBY0w2X2VLWGYwMnlXNjJnenpSNWp2czNReVFhbnU2MWNUeFotOGczTG52VXpSWGlVaG1pdjFhZUZCNGtFc1BsUnMwOU9KcWQ4RlRYS24zTWVKS2RZdVJGa2ZHczVWcHNlQUE0U21lZzA?oc=5",
+        "source": "세이프타임즈",
+        "published": "Tue, 22 Dec 2026 01:00:53 GMT"
       },
       {
-        "title": "코스피, 1% 넘게 올라 5200선…코스닥도 장 초반 2%대 상승 - 매일경제 마켓",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MERsenRsOEZCY0NWZDFERHMyM1FwOVpJNEJFeTNMMkNxbHQxQjdKb3JBcklsTGJPZWluTzNMZ3RUazFPbThZcWxsbG81clRrd0E?oc=5",
-        "source": "매일경제 마켓",
-        "published": "Mon, 21 Dec 2026 00:44:56 GMT"
+        "title": "코스피, 외국인·기관 매도세에 5230선 후퇴···반도체주 약세 - 스마트비즈",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FbzU5bXo0TVl2cl85SUgzazF5dFpFZDJLd3lCd0tuZXdzeWl6RVc4UE5kcmd5cFFBck9GbkdlTDBsS2ZsUG1pLUdxOUhLNGJ3MEJUeDlDSzVyRUljZmRKajJWaEt2VjlFQms5bw?oc=5",
+        "source": "스마트비즈",
+        "published": "Tue, 22 Dec 2026 00:54:40 GMT"
       },
       {
-        "title": "코스피, 美 증시 훈풍 장 초반 '강세'⋯코스닥 '760선' 돌파 - 아이뉴스24",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EQjA4a2ViWXhiQi1xZlBCdlJIa1Rlbm5GZU5fMVd3cm9DdUlWX1dQTHB4TXVtU2FDVVhWVHpBamd1ZXQzdWxXYlMycw?oc=5",
-        "source": "아이뉴스24",
-        "published": "Mon, 21 Dec 2026 00:42:43 GMT"
+        "title": "장 초반 동반 하락한 국내 증시… 코스피 1.03%↓·코스닥 1.23%↓ - 대전일보",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vdlNSUkZCNjFQUEZ3VlhtR3ctUGh0ODMxanFJMUxUQjhPNWNLaW40SUZyZlIxRW9CRjU5UVlyQ3Bzb3d6R1VINUZqRC1ucUNFTTZaTS1KdVA5cVcyTHRndEVwNDJNdFU2Q2JCdUFDa9IBc0FVX3lxTE40a1N5eURNUGM3NzUtN3k3WE1DSHZQN2ZZeTRQbDZJN0pGQ0dLalpGcDc2Rnp5SHFUVEx2cFNIUk0yRlZqZzk3ODdLSlVld1p3RklqVXl6dmgzR2hRMFBXcDh3UmdteWl3M2luQnBkc0Eyc0E?oc=5",
+        "source": "대전일보",
+        "published": "Tue, 22 Dec 2026 00:43:00 GMT"
       }
     ],
-    "미국 주식": [],
+    "미국 주식": [
+      {
+        "title": "뉴욕증시, 기술주 반등에 나흘 연속 상승…S&P500 0.66%↑ - 공감신문",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45TjlkVXlxVVJUY19yYTRPV2tuWDZzUHdOX1pfZ2hsZmFVWTUtaXphdzB0ZEY3M1RiSWFTcjZmR082UjF2RUxsdFUxMVltanhMZDhDdzJvekZtaDFPNWtHeHFqOGt5R05Q?oc=5",
+        "source": "공감신문",
+        "published": "Tue, 22 Dec 2026 01:50:57 GMT"
+      },
+      {
+        "title": "미국 증시는 4거래일 연속 상승세를 이어가며 나스닥 지수가 25,000포인트를 돌파했다. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEJTOWRNcFlmcGFURDdjQmJUckFXZDZlMjJVNEt1V3Fpc0dpSHFuVmdQYi14WGFVNnByVlpGaGpBd2tsZGZIZlQ5cVZrUmt3THctTGhXcVVVT2VEYmVXWEk2UUJ1NFBVQzB5TWFfcGRTdTNvMjBGMHBxZlhHVmxacFBlMGNPdGJH?oc=5",
+        "source": "Vietnam.vn",
+        "published": "Tue, 22 Dec 2026 01:24:05 GMT"
+      },
+      {
+        "title": "월가가 상승세를 보이며 S&P 500과 나스닥 지수가 4거래일 연속 상승했습니다. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQkdJbjVYM3k1WWZJajVwdjJPMHRKWnJ1QWFLa2pyX1JJZTJIWmZJSkRja0dsaDFyZ1VUNEVsUEtQaVl5andJWjlsWEVLcjlVb2VDREhFU2dFOGpLNk9aNDZ1YjBjNUxnUjc4eXFXOWVMWFc4RXcxWmFDMVd3TFJ5MG9ITHRZclBLTjV1RF93Tk9FaXM?oc=5",
+        "source": "Vietnam.vn",
+        "published": "Tue, 22 Dec 2026 01:05:34 GMT"
+      },
+      {
+        "title": "美 증시 4거래일 연속 상승...나스닥100 입성 앤트로픽 4%대 하락 - nbn 시사경제",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yc3hsQjVHTm1oMVI4NDZOSjJxSnROM0E3V0c3TV9DN2h0b2x1OFlSMkJTVjNVNzZ4aFdVa245b041ZldiOXJPZ1NWV0tMV3BHRk5sZGRyaWhoVmVaOEhRdWRnZFRnSzdXLXc?oc=5",
+        "source": "nbn 시사경제",
+        "published": "Tue, 22 Dec 2026 00:06:46 GMT"
+      },
+      {
+        "title": "미국 나스닥 25,000 돌파·S&P500 나흘째 상승에도 반도체 0.67% 하락…미 10년물 금리 5.02% 재돌파 - https://www.newscenterkorea.com/",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISmNldHdiNkJJOWk4M2RMRDhXaWl4OVdPSjhKMlFKM0kzczdaVDNfX2kwTS11VVZoalhSbC12SDY0d0V3NmFxTnpOX1RQelB4QVNxX0ZuZDN3TFZSclRkc3RkaUNLS2t1N3l0MWNJcmhjZw?oc=5",
+        "source": "https://www.newscenterkorea.com/",
+        "published": "Tue, 22 Dec 2026 00:02:49 GMT"
+      },
+      {
+        "title": "[뉴욕증시] 반도체 수출규제 우려에도 대형 기술주 강세…나스닥 0.52%↑ - 신아일보",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1USzJmNnlmLVI4ZFUtTXJ1WDJ1NDBXd0UtaTlTR014M2tyQlY2cGJsN2JVM3REcWZxb01CRmU5QUMxdUVJZDZjR2QyWW0tLUZiY3ZXdFZIbHpDMVRWM3VqRmpyRm53NGJkSHI5Z3JwNno?oc=5",
+        "source": "신아일보",
+        "published": "Mon, 21 Dec 2026 23:13:17 GMT"
+      },
+      {
+        "title": "[뉴욕증시] 나스닥 0.52% 올라…반도체·앤트로픽은 하락 - 자본시장뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44UlZKR0Z3TnVudTB2NHNqQkNlNjBRY09mNjRjaUtQR2NVY253V2pZTHBlMl82eFI4T3BXVkVselFWMVMtZXlLWlVDY2NiU004MFg3WHh0XzNwVngyVEV5MnBHSVNLTzJ2?oc=5",
+        "source": "자본시장뉴스",
+        "published": "Mon, 21 Dec 2026 23:05:00 GMT"
+      },
+      {
+        "title": "뉴욕증시, 빅테크 반등에 4거래일 연속 상승…나스닥 2만5000선 회복 - 산경투데이",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qczJNMFIxcXlUVVoyZ3g5ZE9LMjhQelZIOUNQVUdlTVN2NUozRGdyZy1ka0ZKby1ld1FzTlEwbjJxNWNtU1NnLWZPWWZydnlnMllaNFA5TDdxM0lNTGJUVmF0R1paWDRnRUdoZmxDN3TSAXRBVV95cUxPdGZueGtseG1DQ08wZktqcF90dkZZZElwR1VTLVVzR2VxZjhmejNLd1RFdjQySjdnTWJEVGNhTWVwQXloWENUa1lBdDdWNHRGdWpIQU43b1d1ZUFlYllQRXVybXJZOUxyUE1XTTFFTThOUW93RA?oc=5",
+        "source": "산경투데이",
+        "published": "Mon, 21 Dec 2026 22:14:19 GMT"
+      }
+    ],
     "경제": [],
     "AI 기술": [
       {
-        "title": "\"국가 AI데이터센터, 기업성장에 큰 도움\" - 지디넷코리아",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10ZXppeHJtbGNLdkVHSmE2NDMybEstTlRsNTlnWEptYVpwLS1CcUFIWG53bHFPX3pIYnZfX3Rpcl91a25iTExBUzNYTnFHX1FWS1NUNUlB?oc=5",
-        "source": "지디넷코리아",
-        "published": "Sun, 20 Dec 2026 09:13:26 GMT"
+        "title": "이지스, 디지털 트윈 기반 AI 데이터센터 입지분석 솔루션 출시 - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40VHktLWV5VFBkSzFFNDE5TFRrSndKQTE0M3pkNzg1VnM1VXREODgySzZVNFl3dUdVeDRRV0M0elQ0TXpkbTd4Y2RzbU1keEp4UFRKaG90akI3bmNuVFZyMWtwLWI2T0ZL0gFuQVVfeXFMUEhDTmF3bllBUk5PakVLTTdKUDJ6U3pkcjU3VEkxamxLXzNrVnUyN1dUS2tnalBHc1hNMHA4bGwxeDBtTUxsZVRBNkJ5NFlaRjgyNUVFS251NEJhdVJhR2NETmQ5TENaVkotSFowUFE?oc=5",
+        "source": "머니투데이",
+        "published": "Tue, 22 Dec 2026 03:04:12 GMT"
       },
       {
-        "title": "충남도, 3조3150억 AI 데이터센터 첫 삽…‘AI 수도’ 도약 본격화 - 인더스트리뉴스",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmdWNpbXlIenBnODJkb3JvM1lBaDU2enNWbVFvTTBXX0lTOHVtZkFoUERIZVpaMXFWVTJwWWxrTDVqbk5fZTJaaC1fYlQ1RVluT3lSYU5EeFEtMnJ5VG8zVUF6OVlLZ05qa1NlU2FvS1djdw?oc=5",
-        "source": "인더스트리뉴스",
-        "published": "Sun, 20 Dec 2026 09:04:54 GMT"
+        "title": "LS일렉, 네이버클라우드와 데이터센터 냉각 효율 높인다 - 서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85VXZZc25iUEJRWldEN0l5T293UFNsZDZHR29RSEdqMF9Xa0pYU3dnVENRdnRHN2Q1SUZ0N1dhYVktSmJjZERqLXF6YURiSXdjc2fSAVNBVV95cUxNRkJrbDVLUHFpYzVLN2QyNDlucE9Yd01hempUUXhiTkZOQjlkdUZmTGJGTnZlX0ZTQVhtQnBtZEdUUXJRc2FmeFBHWDVyUk5RLU0zRQ?oc=5",
+        "source": "서울경제",
+        "published": "Tue, 22 Dec 2026 00:55:48 GMT"
       },
       {
-        "title": "[사설] 제주 첫 AI 데이터센터 개소…기대감 크다 - 제주일보",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43Q2RCa0FBLUZfQlY0TnlwdEd1SGRVXzZHVEFsMnJ2TWtxdXVfZWtjX3JnZVk5WG9LX2hJaGV3OHRNQWl6VG4yUWFXY2locGlLQk9MNnJoWkFyQkdqaUdsbzd6d3dERVZhX2tGbA?oc=5",
-        "source": "제주일보",
-        "published": "Sun, 20 Dec 2026 05:56:26 GMT"
+        "title": "LS사우타·네이버클라우드, AI로 데이터센터 냉각 효율 높인다 - 파이낸셜뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmVWJSRjRfZE1XQzFBWWRRMUVFb2JvNlRIc2lGamZ1ZFZvRm1obW1VX29qaTh5WElqb1NDajNYMnNLY1dKa2VSN19pZ3dHSUw2Ym9mdzBHU25LUQ?oc=5",
+        "source": "파이낸셜뉴스",
+        "published": "Tue, 22 Dec 2026 00:10:01 GMT"
       },
       {
-        "title": "AI, 데이터센터 및 에너지 워크숍: 두 자릿수 성장을 위한 인프라 - Vietnam.vn",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdndvZDJ4UGxSQjlKOHVodUk3bkd6TkJXTldaVzA3V2g2aDZBZ1RQVzFzQzlhZjJOZ3ZwYTN0ancxSnhxQ05lZUIta2RGNW9pdDBwOUw3bXlia0NGekl0ZHhtSVJtaW5ZTHA3WjZ3V1dURHhjYUUzVjgxTHhCWGViUk84TExLejlXN2p6Q1pDZ2RObS1WMGc2bEhfYWxNX28?oc=5",
-        "source": "Vietnam.vn",
-        "published": "Sun, 20 Dec 2026 05:02:14 GMT"
+        "title": "LS사우타, 네이버클라우드와 데이터센터 운영 고도화 기술검증 완료 - 전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMWEo5Q0Vaa3NLWFUxOWxoelc0Sjd3b3ZJdDRKamZaMWdMc29PRjNIa215TWFNZFMzMXl5MHU3SFRSa1ZUMk0xYW95Y2Fkdw?oc=5",
+        "source": "전자신문",
+        "published": "Tue, 22 Dec 2026 00:42:34 GMT"
       },
       {
-        "title": "당진에 첫 AI 데이터센터 '첫 삽' - 충청매일",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yTE9PbG1LYktDcXJra1JUdEJyN1RTZERobmhRZ0VNVWJLTzJIMk1INUtoQkJCY1BXWWxYR3lOQ0xzT25xWVBiandBc2czWEs1eHNsT0lhelZNYTVMZzgyU0lwUllIOG5uVEE?oc=5",
-        "source": "충청매일",
-        "published": "Sun, 20 Dec 2026 04:55:00 GMT"
+        "title": "LS사우타, 네이버 데이터센터 냉각설비에 AI 적용 - 디일렉",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDalVlVmhxbmhqd2JudUxScjctRHBPRnROZFZyTEgyWWxqWkE1WXAtUlZVQmI1ekVrYTA0bXFqZXNxdjNBVnpuOEpILWRIazFQUk9Rc0N3T2J4NlRXd0JJTTFDXzZEQQ?oc=5",
+        "source": "디일렉",
+        "published": "Tue, 22 Dec 2026 00:38:25 GMT"
       },
       {
-        "title": "당진시, 첫 AI 데이터센터 건립 착수 - 전국매일신문",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14T3lhMzRTUFJrLWZudDR1V0N4Tk9iU19tdzRCbkFaeUJDUE1JWDFiZnVGa3RvZkVYa3BJSlRiQTRXejVGTnpPWnNobl9iRXRYVmx2Zm9LcHVkWWVLZlF4U2UtS1Y2VEJmXzZYUmJB?oc=5",
-        "source": "전국매일신문",
-        "published": "Sun, 20 Dec 2026 03:14:45 GMT"
+        "title": "타임X AI, 혈액 진단 기술에 AI 접목…치매 예방 플랫폼 사업 모색 - 전자신문",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Q0lQUTZkSG50YWl3a3U1emV3TEU4OUkxalRsb211dnpNWWZhRnFXQVdUOTI4bjdtZEg1cVFEMng4MmRxcXU2U1BSazBKZw?oc=5",
+        "source": "전자신문",
+        "published": "Mon, 21 Dec 2026 06:53:15 GMT"
       },
       {
-        "title": "현대차그룹, 새만금 AI 데이터센터 구축 4조 투입…글로벌 빅테크 유치 추진 - 세계일보",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KbF9KRTItNWUtck4wSEVVUkM3akRzNWNqbHo3UHJIblNVc2hQQ0dHQVBoaVdJMWc5OVlRdlMwWi1INDNvVjJBU0doTFlNQV9oeUdpWGlMbzY?oc=5",
-        "source": "세계일보",
-        "published": "Sun, 20 Dec 2026 02:07:32 GMT"
+        "title": "임대형 인공지능 데이터센터 통합투자세액공제 한시 적용 - 한국세정신문",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jTDVCd3FBMGxocVVNM2owdGFUeXpxeG5nMmk4d1B0NUNfcjlKTnhMUXpaQWtwa1VmVWpCWTVVNDhJQjNyZE42YjBPa194bE1mSldHVXNJb05UYThPQ0ROaXF4QQ?oc=5",
+        "source": "한국세정신문",
+        "published": "Tue, 22 Dec 2026 03:01:34 GMT"
+      },
+      {
+        "title": "LS사우타, 네이버클라우드와 AI 데이터센터 냉각 기술 실증 완료 - Korea IT Times",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBKUGltbm9nVi02VXliR1V5LTVya01SS3NndkVrVFl3YXA4X3F1ZGpScXdPc3pTaTVsTlpvZGNyUTcweklWMm5LZkphWVlZb2FyTEoxQ041NjM5V0FYVUIya0VKNXhQM3VqdTVBSmtFdko?oc=5",
+        "source": "Korea IT Times",
+        "published": "Tue, 22 Dec 2026 02:28:03 GMT"
       }
     ]
   },
-  "errors": {
-    "미국 주식": "HTTP Error 429: Too Many Requests"
-  }
+  "errors": {}
 }
