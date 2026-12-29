@@ -1,145 +1,175 @@
 {
-  "updated_at": "2026-12-28T11:35:43+09:00",
+  "updated_at": "2026-12-29T13:31:14+09:00",
   "categories": {
     "반도체": [
       {
-        "title": "SK하이닉스, HBM4E 양산 개시…'삼전닉스' 7세대 경쟁 본격화 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LT3VmSF9uZ1EyeU1YbkRjWE9IUXdST1pOMTg0dXRZS3FCRXFnZFk1b1FYeG9ncmQtRlg0YjZzNDdhTnlfNXZIMEN1bHFXZDhGbnBRVEJqeGU4QmZPd0IyY3lkdmVHREp2eDdFQdIBckFVX3lxTE5lVGUwVzdxNXVEYTJVSkxPWUNiMjBfUXFCU3JHZmFaX085VklfcGt0Q2NuVS0yOVZwRGpMYUFEa3hTVi1NRjJ6RTJXMG9PWDNIaGlpdGhzdzlDSEM5THY5RWNuLWJuaHJqYUxJVWlXdjZnQQ?oc=5",
-        "source": "머니투데이",
-        "published": "Sun, 27 Dec 2026 23:36:42 GMT"
-      },
-      {
-        "title": "삼성, HBM 공급 다각화…\"내년 시장 점유율 선두\" - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95WjdCNnhiZmZLRTMtSkVvX1UzbHpTWG4temtZZHdYZGtEMjJRSXJIVlJ5NjMyaElnM0JCN0Z2Y1JUZy1mdHd1TmFsaFpBaUFpVmxGOTRSeEpUQQ?oc=5",
+        "title": "\"HBM 수요 35배\" 대박 전망…삼전닉스, 내년 승부처는? - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX21lbFoyQVlUZXRGVzVINFAxM3V2ODY4T1dYX0VpM1Q0TG9UYmF3emozRElQeE01U0sxQnJLUEZ6NTlTM2R3dVlIeFNrTFNxQTlNdm5IOFMtZw?oc=5",
         "source": "한국경제",
-        "published": "Sun, 27 Dec 2026 08:19:02 GMT"
+        "published": "Tue, 29 Dec 2026 02:18:50 GMT"
       },
       {
-        "title": "삼전닉스, 'HBM 왕좌 쟁탈전'…SK하이닉스, 8단으로 양산부터 - 머니투데이",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BRHFiTE4yRS1tai1ydGVFbVN3LWtUUGNaUmFkTFNuZS11aHpaVjJQWlVZdEtKSE9GaEE2LXJGdDdpbmRUMDI4Vm1raGp5SVU1OU1nWUpROTU2UG5pYmRrZzJURk5MUVpDeEJJYdIBckFVX3lxTE9RRU9LTm1PS0U5YXpvWmJSbVFYMDNCTDRmVzhkWFNOVjFBd2RKNUdiWUN5UEJLOFRHVHhCMFMtZ3M2U0VybF95VG1KdnRfVGdvUmNQVmhFSDJoNllLOUhkUkhIeV9DWHBkZXdIb2xzdnBmZw?oc=5",
-        "source": "머니투데이",
-        "published": "Sun, 27 Dec 2026 08:07:39 GMT"
-      },
-      {
-        "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전 - 한국경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56a25UOHRPbFRvWWFIb21RS0t1eTJGc0xlczdneklnVkJGVmYwd1R1SEZsaTRGaTdYME5EQlMxb2NDazBXSDdabkw3YjllY2Y4ejlfLXpYaHlzQQ?oc=5",
-        "source": "한국경제",
-        "published": "Sun, 27 Dec 2026 08:02:21 GMT"
-      },
-      {
-        "title": "SK, 첫 HBM4E 양산 발표…내년 차세대 AI메모리 '진검승부' - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT2FGM0RiejFweFZySlRocFBaWXlpQnVtN2Z5cjRLS2ZReUlhVGEyd1RXdUZYU3ZTM1ptNUxIdFNuUllDekFzcnRPUEVnOVd1ejI5bDRTdXd0cUlJcVV0M2JJenp2TXFRYWhvc2s1cEpKZkl4WUJFN05oSUdROVRMSw?oc=5",
+        "title": "월가 \"메모리 가격 정점 온다\"…그래도 삼전닉스는 'HBM 방패' - 이데일리",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObDBXSXBTX0lNTGY2YnY2UEZrUXhSckh1TF9tVnp4c2Z5QVVlSUVOa0dsNVV3UWRYYkZrQXUwYlh3Y25kNlhYTTM0S2FvR19CNUxQMGZyeHZEbmhxM0pVVEhDQnhqWFBBX2M5YnVRMy13WDJNTnlWZk15ZGphbHA4bQ?oc=5",
         "source": "이데일리",
-        "published": "Sun, 27 Dec 2026 06:07:03 GMT"
+        "published": "Mon, 28 Dec 2026 20:00:05 GMT"
       },
       {
-        "title": "삼성·SK하이닉스 영업익 1000조 시대…불붙는 HBM 패권 경쟁 - 블로터",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05MndSRUFYVmVyUWp5MDZNMG5OUVBpRkJxZHBBdzR6aWRWcnZrZzh1XzZCb3h1TVo2SXBfVlh6YWpMc0VzN0U1enBHQU5VMG82cXVHUTc1YVIzZ3FtZW00Y1BFTVpjNEZS0gFsQVVfeXFMT1Y3bkFYaHlzTE9fb0psN1UydlhFUXFVV242LTVSWHFzS1dEVzhPN3pINWM1dnl4WlhRVFJUaFpaQXU3SWhXeU14ZXZydlBLaExhU3ZLclZzS0MtZm52SHVCYW5fUGJlUkFyeHBu?oc=5",
-        "source": "블로터",
-        "published": "Mon, 28 Dec 2026 02:12:19 GMT"
+        "title": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SFNSTWJVSTVGOTJ5aGVGTDJqWmlBMVdmVkVmcG5wQjMtT2tqNmEzUWJkUkxKd2RudVdTdThQSnN6UWZrN3lVa3hZRnJSbi1MdXRWS1BGZHRjZw?oc=5",
+        "source": "한국경제",
+        "published": "Mon, 28 Dec 2026 08:36:35 GMT"
       },
       {
-        "title": "SK하이닉스 주가 장중 2%대 내려, 미국 '대중 반도체 수출통제법' 발효 임박에 반도체주 약세 - 비즈니스포스트",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdnV0SXY3RjVkSjBmbUh5R2QzbzdLbmtPUENBemh6THNoOVVlcXdWZVQ3MGlXZDZNZGkycHk4OWpEejk1QXVkOHExZkxaNjJINWZxeXBDR3JBWlJBaWlIM2RuaXJ5VzlWcG1kUVZYdFQyUk0?oc=5",
-        "source": "비즈니스포스트",
-        "published": "Mon, 28 Dec 2026 01:39:43 GMT"
+        "title": "[단독] SK하이닉스, ‘3D 적층 디램’ 넥스트 HBM으로 낙점…삼성과 정면 승부 - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52WUlwR3hfeno2bjBQdUhMU2pVWUN3aTMtdHRjUEFpaWFqajVTdWFMWGFHNjlXel94TkZ1MG9mWllkd252ankwT2JIUTMwMnJBVExNWmVoLXcyZw?oc=5",
+        "source": "한국경제",
+        "published": "Mon, 28 Dec 2026 06:01:43 GMT"
       },
       {
-        "title": "SK하이닉스 HBM4E 조기 양산에 삼성전자도 맞불…내년 AI 메모리 시장 '격돌' - Queen 이코노미퀸",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sUEVqbGZDWWYwQWd1OTFMbmNFejlyTkpvMG1idkpvdElCZlhwMmp5T2prRnF6aFRDT1hxT1hnZXdReFdUaXdpaXR4dXdMWV9uN0FrMy1Xamo1Y2g4TFJsMl8xTGxhTnFW?oc=5",
-        "source": "Queen 이코노미퀸",
-        "published": "Mon, 28 Dec 2026 01:31:29 GMT"
+        "title": "이러다 삼성에 따라잡힐라…SK하이닉스 '승부수' 띄웠다 [분석+] - 한국경제",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KOXYySExKQWpxUE81T0xzcXo1TDdBMG9ZWlpRZnJVSk82aWNRa0V4blVVTFhhenZQclRlY2sxWGk0OVBEX1BsTWxEcFVxdFdnWm9ONkVDenpTdw?oc=5",
+        "source": "한국경제",
+        "published": "Mon, 28 Dec 2026 05:46:08 GMT"
+      },
+      {
+        "title": "불붙는 HBM4E 경쟁…심화된 삼성전자·SK하이닉스 주도권 쟁탈전 [반도체레이다] - 디지털데일리",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPb2xOSlVHQmNoUEQzTjlkYk1MOWVtWjRrSTVqdTVkVnM4S0didWZRNWRjZlNOMFJEODBjQm1HWU5zSVQ1SWxnMDJLVTd3cWREakdVQ3VNX3d1ZTdHY3RjRUE1d20?oc=5",
+        "source": "디지털데일리",
+        "published": "Mon, 28 Dec 2026 08:16:59 GMT"
+      },
+      {
+        "title": "HBM 속도 전쟁 넘어 '용량' 싸움⋯삼성·SK, 35배 커질 ASIC 수요 잡아라 - 아이뉴스24",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14WW11RWtBWnA5WFBReFBhSldxSk80M1JiZ2xDZHF0bmptSWl6UURPN3Vsb3JxZ2ZPWXI0UTl6TENWSW1hOUJlRzFsQQ?oc=5",
+        "source": "아이뉴스24",
+        "published": "Tue, 29 Dec 2026 03:40:30 GMT"
+      },
+      {
+        "title": "젠슨 황, CES서 대외 행보 본격화…삼성전자·SK하이닉스 메모리 협력 메시지 주목 - 뉴시스",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKQmwyZFQtNHZqRURCa1ViSzRjeTdDWlMxREVieWtDMnJ4NnNGcGJvaGRiNGhiWHJhenhpR3FvWWRXQzVjWGdfdzdSR1VielRhNGJubkFmcXVkVGdaNndHY9IBeEFVX3lxTFBJSGZNZWRvYkhWUzdkSnJHWnhHLVREWmNMRUFrc2pmbXpfbGFtMTdWeVVtcFZoRXppd1dKZ25qOU1Jd2lvRFFSbDZJa1hhRTlkSmM5WlJiTTJINUM3NVBkTFRFYlJCel8tNjBSRnRwT0JSa3pVMHR2NQ?oc=5",
+        "source": "뉴시스",
+        "published": "Tue, 29 Dec 2026 02:38:15 GMT"
       }
     ],
     "국내 주식": [
       {
-        "title": "코스피, 반도체주 약세에 5,200선 하회…코스닥 상승 전환 - 산경투데이",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxM1JZazNOdUN0SXA3RG1qT2dULVRscDNxdUpQdXRTdDl3dmpGV1Yzcm96N1VtaEh6Z0plcDlVd1lLRFpFcnRfTlR6Z3J2WFd0NlZickZYREdjWl9mQ1dYUGVyaWRXc2RwUjFadzFHRDXSAXRBVV95cUxPMDJrbGtyYlVFWFJCdlBjNFo4ZjJpNjRUUENGUWRpQlJJRG9yNEhJQVQzSThrZndONDJVUC1VeHpUa1VJM016NmhCTTNMRmtKNXJkNFU5VzFxbUpYX2xyZ2V2QmdGeXdsdmNmdUYzeC1MblpmaQ?oc=5",
-        "source": "산경투데이",
-        "published": "Mon, 28 Dec 2026 02:32:44 GMT"
+        "title": "'미중 반도체 전운' 선반영? 코스피·코스닥 1%대 강세 - 연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1EWG9wQzlkUk5zQkcxdGNmMGM2YjNKaGtQeE9xR2l1VFJvbmZaM1V2YkVsWXZFRVZQYjh0TEx5ekVUUGJHUXZGT2x1ZGt5SFRsY2h5VkRrMlJvRXPSAWBBVV95cUxNZjdITGNXM3JsSlJpaU5qMUZOcTRBd0hKSWhKaXgyYlR5bjUzZWpKZkx0UHhXa3NOcEZuQnI1QWVTUXN2QjZWejFRTlZBQ2NVTTJpZm9PZnlyS2lLejNRX3U?oc=5",
+        "source": "연합뉴스",
+        "published": "Tue, 29 Dec 2026 02:26:32 GMT"
       },
       {
-        "title": "[오늘의 증시] 코스피 5170선 하락…코스닥 738선 소폭 상승 - 잡포스트",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE11UDk4ZG5kb2xHR0I0WEVGb096bVYxTmFWSVRMN01SQXQtX3RRM2hELXJ0MTZKNElFLWE2UEZVRlk5UDJhUFRBTUM2alZmdFlBS1ZGeTNVVHpQMFcyR3E2bUh0RnRHNnRhVkJ3NElR0gFyQVVfeXFMT0ZmYmwzYnByNEY4UWZtM1FrdTlZR3JILUpxQmZXU3ltb0RwNEtWeUwycXRHeEFuQUlHNDZfVkNqRTZtclJjQnZ1ampNSmlGMHUwa2NtT3B6MTFQY0NueHFCZ25uREhRdEVmNlkwQ08yWC1B?oc=5",
+        "title": "미장 휘청였는데 삼전닉스 '껑충'...\"쿠바 공습 영향 제한적\" 왜? - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xNnhwRkRwRndvNEZkVkNmSjI3eWVlSHdheXhMMEJYdHIwTkNuQjZhckVPendyakdyalJxWGd4SXVyd0hRODdTbWk3M3J4RGJDaUdNZlBTZFA4aG03TmxIRTJQRXd5M2140gFuQVVfeXFMUDZUbWVSNE5rNklhQ3A2OU8zN3NkSXRnMjlyeW1KYXJHb1MzYVdPLWpaV3RWanM2QmRnek9OZkpjUF9oZmdCYnF3RlVDb3h6ODZMRWlSbEdhUldMNklqdV9LbXFZVkx5VGFaRlVMcWc?oc=5",
+        "source": "머니투데이",
+        "published": "Tue, 29 Dec 2026 00:30:50 GMT"
+      },
+      {
+        "title": "[오늘의 증시] 코스피 5200선 회복·코스닥 1.40% 상승…국내 증시 동반 강세 - 잡포스트",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GNXJ1aGdYTDR3ZEtvMjhRNTN1QzRQX2Z6MmdxZENua1puSE9MdldlTllMLXBQa2Z0UU5XNnl5YWVqS2IzQURxLXVVUVRQR05jZm92bUY5d0xLQ2ExZ0hBekZnQkJMdnhOTlQtMV9B0gFyQVVfeXFMTmF2YlE1U0ZWX2t4dml5Q2FQcUMwTmNYeXlld1dwY2hoNlVEaXAyNHV3ZjNrQ0NQcDdtbFBiVEY1bTV2TmRlNFQycFZsMks3UmhCWmI4MjFWMTh3eDB4dGxLekp4enZCZ1Vvb2pvTnRjV3d3?oc=5",
         "source": "잡포스트",
-        "published": "Mon, 28 Dec 2026 01:42:02 GMT"
+        "published": "Tue, 29 Dec 2026 01:32:53 GMT"
       },
       {
-        "title": "코스피, 1.4% 하락 후 낙폭 축소…코스닥은 상승 전환 - 뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SX3N3SkpKSXExNlFseFVXcmJDRkNTTXFLb2FMRmlyc0doT3Nkbmx2a0lWZ1Jla1BiRVVLSEJvbEtwdDNkTEM3NWNtX1lCRXMxYmt2TGpweEt0ZWVF?oc=5",
+        "title": "코스피·코스닥 동반 상승…코스피 장중 5,210선 - 뉴스21 통신",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14ZGpkYjMtXzFOMmh0VWxGV1d2SmExem5oNmp6Qm5jSzI2M1kyLV94MUpGQ1A1U2pNUk9sY2JBbFBwU3NyeDlCZHAtLThYRVFNa2laOEV3?oc=5",
+        "source": "뉴스21 통신",
+        "published": "Tue, 29 Dec 2026 00:56:13 GMT"
+      },
+      {
+        "title": "코스피, 장 초반 1%대 상승 5200선 탈환…코스닥도 강세 - 강원도민일보",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2TGtEaU5HUUc5TzJ4NTlqajl1SVlHVHBZdXNXUXdhdlRzVlQ0bXZDRU5pWHVNMmo3R04xOFE1SlRXekNKZlBPQl9mZHhDODdlbVdtMjl5NDFpREVvN3M1V21FMXo4XzQ?oc=5",
+        "source": "강원도민일보",
+        "published": "Tue, 29 Dec 2026 00:28:17 GMT"
+      },
+      {
+        "title": "배당락에도 코스피·코스닥 1%대 동반 강세⋯SK하이닉스 3%↑ - 이투데이",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mU0Rvb0RydkpIblFyM2lGQUVKWWplMVhRM1ZBcEVYaFBld1htaUNfZm00RlB3cE00RkRMc3ZwVmlRTWt0cEVLMUljLThwUmgwbDBzUHFON3Utam5oaGxadVp1elItb0lpYW1sQ2JwTEpwUHFq?oc=5",
+        "source": "이투데이",
+        "published": "Tue, 29 Dec 2026 00:19:00 GMT"
+      },
+      {
+        "title": "코스피·코스닥 일제히 상승 - 뉴스1",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50bDRxY29WVFNFcW05NjBaeE1hSEdlR3Baamw3eVU1MUNvdF9JanlUSlE2d0ZHelpXM3g3MW9VZ3VnWUhrWDd5NzM4QQ?oc=5",
+        "source": "뉴스1",
+        "published": "Tue, 29 Dec 2026 00:17:22 GMT"
+      },
+      {
+        "title": "[개장시황] 코스피·코스닥 동반 상승…반도체·자동차株 강세 - 뉴스핌",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52T2V1dVhiMndSbWR1TFczV1pHWnAzTmtiSVJOLVFuWFlMZE42TGVONTV5a2VQUlRWeGxEWU1SVEhtNzlwMGVnWXVjZUtpWUZ5X2hHVFBjc1AxOFNY?oc=5",
         "source": "뉴스핌",
-        "published": "Mon, 28 Dec 2026 01:31:00 GMT"
-      },
-      {
-        "title": "코스피, 외국인·기관 동반 매도에 장중 5,200선 하회…코스닥은 상승 전환 - https://www.ppss.kr/",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRZHNqbmZoSlY2OEc5TXhNbUFoSTBhaldmcVpHLWk0OWE2d3lrQUZBdG0xV3pkTWR5ZXBGNWZsQ0sxdTJQNnRZcnQ3Z3Y3a01kQXpGMFlEUHMyTUItUmd1UzhWR2k?oc=5",
-        "source": "https://www.ppss.kr/",
-        "published": "Mon, 28 Dec 2026 01:14:36 GMT"
-      },
-      {
-        "title": "연말 증시 혼조세…코스피 내리고 코스닥 반등 - 재경일보",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wVHl2dkZmcWhKeENjVjg2OGl6QXZsNVBkY0FQeENhcUc2TDdjQVFkWVhETk1kclJFTncxMi1ZZEtkbi1xZVpFelItSQ?oc=5",
-        "source": "재경일보",
-        "published": "Mon, 28 Dec 2026 01:05:10 GMT"
-      },
-      {
-        "title": "코스피 5200선 붕괴…반도체 대형주 동반 하락 - 애드뉴스인천",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pUS1LLVJCRERiaTg2aEl4TnZMQWM4YTlSQnY0SjNPRy1rUG5kc1BmYk56NUNkeXZIMlgwN2FSSklGT1dKOGJmYXY3S25HNFFKWTFfR2RVeTgtS2RxTGJpcTA0UzNzU0ZrMVo0?oc=5",
-        "source": "애드뉴스인천",
-        "published": "Mon, 28 Dec 2026 01:00:42 GMT"
-      },
-      {
-        "title": "[개장시황] 외국인·기관 '팔자'에 코스피 1.4%↓…코스닥도 약세 - 뉴스핌",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qcFd3U3hvREhmSDJ3R3ZucGpTMHlaWC1DeDdsaEhKT3JkNjJUbm9JVmxneHJsZVZZNnpFQ295Y255Vy1Nb2ozVFh6cERJdk93c29PYWZTZEFCRUE1?oc=5",
-        "source": "뉴스핌",
-        "published": "Mon, 28 Dec 2026 00:34:00 GMT"
+        "published": "Tue, 29 Dec 2026 00:16:00 GMT"
       }
     ],
-    "미국 주식": [],
-    "경제": [
+    "미국 주식": [
       {
-        "title": "[2027 경제전망①] 성장 눈높이 높아진 한국 경제…고금리·환율이 경기 회복 좌우 - 아주경제",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UNExmR2U4TzFTMHF2OWo5b25hSWlVSmprXzJuenFjdVMzdjBLaTNfcGNnT25ZcXAyRHFYUHBnbGV0WW9lR2NlRUpHSFUyd3JjOXN1alE4UHRCQQ?oc=5",
-        "source": "아주경제",
-        "published": "Sun, 27 Dec 2026 06:24:48 GMT"
+        "title": "쿠바 공습·반도체 규제에 뉴욕증시 하락…나스닥 0.38% 빠져 - 공감신문",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15LVZmclRrdDdXQWlUX3FXUWo5YWNxZXN2MVBmbDZ1cEU2TW9sUEVBOTRPVUtzaE9RWl9hMWw2TVNaeW1YVERnVmtVcGp4UjhoQTEwMEdHdTJKYnplbFcxdzhwNnZkNWNU?oc=5",
+        "source": "공감신문",
+        "published": "Tue, 29 Dec 2026 02:20:45 GMT"
+      },
+      {
+        "title": "[뉴욕증시] 쿠바 공습·AI칩 규제 우려에 하락…나스닥 0.38%↓ - 데일리톱텐",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wUUJfY1VaYVcwam1Td3BnNXZzZy03SFRYbTg3U1cweldfaUtYcC03RHNZQ29VbkRMSGlMS2pLTkdmSVRaNWtzbHNjQ2hHdVJOOGNid2taaXVuTDdia1lucGc1aTVyS2M?oc=5",
+        "source": "데일리톱텐",
+        "published": "Mon, 28 Dec 2026 22:58:00 GMT"
+      },
+      {
+        "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에도 나스닥·S＆P500 약세 - 서울신문",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE41bjRXczEyZjQzMVhBclRKUlMwRHNtdUVKZW9JbVA5RmpWTDNGdERMb1BRVXhfc25aMnl2S1NmMmhWMnNDNlVmeFBCMFR5TTR1TUNIOGlfbGVrNTA2NV9BVnpVTWZsY2czSXcxWDBOeExRM29YazRyY1N0Rmw1dw?oc=5",
+        "source": "서울신문",
+        "published": "Mon, 28 Dec 2026 21:19:06 GMT"
       }
     ],
+    "경제": [],
     "AI 기술": [
       {
-        "title": "케이뱅크, AI 전용 데이터센터 신설...금융 혁신 속도낸다 - 파이낸셜뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YaGdWdC1fcWh4aFF6MzcwNmJKeGJzQk1FRGpZemtxUHR2SGlNZ0dIRTVyT3hGb0F4c21wZFVaaVY5MXF0S3c4dUNqUW0tbDlXYUdHZm1QeDlpQQ?oc=5",
-        "source": "파이낸셜뉴스",
-        "published": "Mon, 28 Dec 2026 01:36:50 GMT"
-      },
-      {
-        "title": "케이뱅크, AI 전용 데이터센터 신설…금융 서비스 개발 속도 - 이데일리",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcE5ObUVQYnp1YXZSRU55ZE4zMTNUQ193cU5qZ3ZEQ1pGSW5WOXRZREFfb3Jadl80NWV0X2FtQ0JFcWpuOU1pSW5HZ0tmVmg1czJ4WUx1Mi02aW01Z01oZld1TVBubGlLWXRoZHNGZF9JUmNKNU01TmU3RDNQY3lUOQ?oc=5",
-        "source": "이데일리",
-        "published": "Mon, 28 Dec 2026 00:42:00 GMT"
-      },
-      {
-        "title": "“원전·AI 데이터센터 설계 특화…글로벌 엔지니어링 기업 도전” - 매일경제",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YSHRWTzdQdEdjV0RHMjBjcXNxbEwzX25ZNlNoQW1KQmNvVU1iWTVEV1g0NTdjYmhfVXNHejFPNUQ0TGdYUjFibU9MNko5YkFaakxwNTNn?oc=5",
+        "title": "\"AI 응답 속도 높여라\"… 강남 빌딩에 터 잡는 데이터센터 - 매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9temZBVDQ5OVRqeEN3a3J1NkU3Nm42MkMzaXB1Qlh3bWhpMDBmaW4zN3ZWTXE2aU9OQllCZ2lDU1VCdlNWR2U0UFBJMTJOQQ?oc=5",
         "source": "매일경제",
-        "published": "Sun, 27 Dec 2026 03:00:00 GMT"
+        "published": "Mon, 28 Dec 2026 08:06:47 GMT"
       },
       {
-        "title": "케이뱅크, AI 전용 데이터센터 구축…금융 AI 고도화 - 전자신문",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zNndDYkkzUFBzem5NdlBRcGhadUJ0dUVEbDVTTE0zYTdGb2tJTjFabnhPOVc0RGRQeGdjWWg5OE5nVFRPaDVIQkVwdFQ3Zw?oc=5",
-        "source": "전자신문",
-        "published": "Mon, 28 Dec 2026 02:09:11 GMT"
+        "title": "[2027 산업기상도③] 반도체 키우고 사업 판 바꾸고…4대 그룹 대전환 - 대한데일리",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wOTVQQ013RXd5cXg1WTQwSlZqcWFqNjBJc2ZTaVdnVE54M2pnbERCdGd3bzRXU3RUTl9ERHBzNnFfX3ExcmFGWU8wQTkzSTR1YlpFQlUxTUtpMnA1S012N1dic0JJdnNKR0tR?oc=5",
+        "source": "대한데일리",
+        "published": "Tue, 29 Dec 2026 04:14:27 GMT"
       },
       {
-        "title": "케이뱅크, AI 전용 데이터센터 신설…GPU 플랫폼 구축 완료 - 디지털데일리",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoVFFUV2FfaUxuWTlNaUl4ZW5VYk1lUWVTUFBMcFVqaGpOUUxRT0M0WVZ5aGpOLUxlaE4yenkxUXFjSHhpcWRkcDZqY0N1S3FLN2hfTTR0U3R0d2FPSFpfcG8tU2Y?oc=5",
-        "source": "디지털데일리",
-        "published": "Mon, 28 Dec 2026 00:33:19 GMT"
+        "title": "AI 서버 열 잡아라..건설사들, 데이터센터 냉각 기술 경쟁 - 포쓰저널",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YNHVkY0gydmNqWmF5SHNmNEpGQzZ3LUV2OFpFTWVsR0xXWGdFbGc4NnNGYkVMWS1VSE9Va096SW92bFYxX2lrZ0pNbjZ3cXNZTmtaVzFadW51R3c5SG1KLUtIcVA?oc=5",
+        "source": "포쓰저널",
+        "published": "Tue, 29 Dec 2026 00:52:09 GMT"
       },
       {
-        "title": "케이뱅크, AI 전용 데이터센터·GPU 플랫폼 구축…금융서비스 개발 역량 강화 - 글로벌이코노믹",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeWlTanExamJ0Qmg5QVpyOHUwWTNZZFhYR0xydG5QVUJVb0lscFJnNThwSnNkUEFxcXFZMmdfU0Z0bnMwSllRNmdIM1hNbVkzc0lqQ3FhMUVlRVVsQ0FNZnBzQ0drdVdWOUtOdEdiaC03UEFVaTdxSl9VcWxwcWtqYVlmaw?oc=5",
-        "source": "글로벌이코노믹",
-        "published": "Mon, 28 Dec 2026 01:56:47 GMT"
+        "title": "코드는 AI가 짜고, 데이터센터는 사람이 짓는다 - 지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xNVl6WFA4aEdiNUg2YUpMU3JtZmpTVXdjZkg3Nmg2cFRZdDM5MmN2U3FSX096bmpkLXY3OV9QV0ZmQlFmMW1LZ3B5eUdSdmZMN2F6YUp3?oc=5",
+        "source": "지디넷코리아",
+        "published": "Tue, 29 Dec 2026 00:41:01 GMT"
+      },
+      {
+        "title": "한국폴리텍대 인천캠퍼스, 아마존 인턴십 연계 데이터센터 인재 양성 - livesnews.com",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FbjFTdEdUdF9USmtQYjV0YUI3V0x3QThSWDhDNlRBSUtnT3RBTUl4MF9sbGQ5MnpUVmltcE1EWGFMdjc5RlE2V19NTDI5OU5IUnotTWlaN2J5SlVmc21NSjln?oc=5",
+        "source": "livesnews.com",
+        "published": "Mon, 28 Dec 2026 23:33:19 GMT"
+      },
+      {
+        "title": "[2027 AI 대전망 ②] AI 패권, 플랫폼이 결정…한국, 기술 주권 시험대 - 뉴시안",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fZ1BILWFWNEF2RjFHNFN1U0ZMR3JrMlJUbHBpZ1l0LUs2UWNiUS04VlJXNk1IX0NLeE1zYUNMVG1XdWo2YUlMRldKZU5lbG9nRUtsVmhVbUxBYUJqdGhlOEFfMjVxa3RndGNYVw?oc=5",
+        "source": "뉴시안",
+        "published": "Mon, 28 Dec 2026 21:46:54 GMT"
+      },
+      {
+        "title": "[데이터센터 REPORT ⑥] 엔비디아가 바꾼 산업지도… AI 데이터센터의 새로운 생태계 - https://www.climatepol.com/",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BWlItTFVpQlpNTGlURGN6aG5QSU14WjF0OWdGWEVtMXVWMUtzTHpHbEJEeC1saWZhODc2dXN1QkQ2WENJN0VldW5TdzJpcGJyc2tlXzNYLWE3U21jZjk0U0tFVi1CZU9jWlpxbA?oc=5",
+        "source": "https://www.climatepol.com/",
+        "published": "Mon, 28 Dec 2026 15:18:01 GMT"
+      },
+      {
+        "title": "케이뱅크, AI 전용 데이터센터 신설…GPU 플랫폼 구축 완료 - 뉴스1",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DMUctejFwYlRnYVZBNEpZNWVzUWdXYjZrVlE2SVg3MzRYdzI0MmhxaEc3UzBxbU4xQVVhNzd3ZkRYWkFuT3ppUDEweGVpR01tUDE4N05FR2dwaXN0Y0xlaUxR?oc=5",
+        "source": "뉴스1",
+        "published": "Mon, 28 Dec 2026 09:01:29 GMT"
       }
     ]
   },
